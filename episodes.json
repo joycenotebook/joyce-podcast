@@ -499,15 +499,16 @@
     {
       "id": "ep-085",
       "title": "EP 45.如果人工智能已经能做顶尖数学了，数学家以后还干啥？｜a16z",
-      "file": "ep-085.mp3",
-      "duration_sec": 1755,
-      "size_bytes": 28080212,
+      "file": "ep-085-v2.mp3",
+      "duration_sec": 1858,
+      "size_bytes": 29727118,
       "desc": "别把这场巨变看成人和机器赛跑。产出速度甩开了人类理解速度；吓人的提速都有边界；执行变便宜之后，值钱的是挑题、讲清楚，以及你把快乐放在哪一层。",
       "pub_date": "2026-12-08T11:45:00+08:00",
       "listed": true,
-      "duration": 1755,
-      "duration_mmss": "29:15",
-      "size": 28080212
+      "guid": "https://joycenotebook.github.io/joyce-podcast/audio/ep-085.mp3",
+      "duration": 1858,
+      "duration_mmss": "30:58",
+      "size": 29727118
     }
   ]
 }
