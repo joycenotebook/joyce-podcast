@@ -12,7 +12,7 @@
 
 如果你希望继续收到这类筛选，把表达练成肌肉记忆，可以订阅，节目微信听友群【好事发声听友群】。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:42:36 +0000</lastBuildDate>
     <generator>dai-kexing</generator>
     <itunes:owner>
       <email>lijiexin2010@163.com</email>
@@ -40,6 +40,85 @@
       <title>发声 Taste, Out loud</title>
       <link>https://joycenotebook.github.io/joyce-podcast/</link>
     </image>
+    <item>
+      <title>EP 45.如果人工智能已经能做顶尖数学了，数学家以后还干啥？｜a16z</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-085.html</link>
+      <description>&lt;p&gt;【欢迎订阅】&lt;/p&gt;
+&lt;p&gt;原文：a16z Frontier Show，《If AI Can Do the Math, What Do the Mathematicians Do?》。主持 Robert Hackett。嘉宾 Ittai Abraham、Dan Boneh、Scott Duke Kominers、Justin Thaler。原片约一个半小时，2026-11-28 发布。&lt;/p&gt;
+&lt;p&gt;定位：如果人工智能已经能做顶尖数学了，数学家以后还干啥？这一集不背奥数榜，也不把数学讲成人和机器赛跑。四位学者把同一场震动拆开：特定难题被一小时推进，学术流通系统被投稿冲垮；机器能验对错，人却可能读不懂；苦熬多年的题被收进奖杯袋；招人时一百篇提示论文对上自己啃下的两道题；同一套模型帮上一道旧题，另一道纹丝不动。&lt;/p&gt;
+&lt;h2&gt;关键判断逻辑&lt;/h2&gt;
+&lt;p&gt;先看现象，再看它改的是哪一层，最后看边界。漏掉后半句，就会只剩恐慌或者崇拜。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;产量暴涨，先冲垮的是流通，不是「做学术这件事坏了」。&lt;/strong&gt; Ittai 一类度量空间嵌入题卡了大约两年，今年夏天模型大约一小时做出实质推进。他口述，OpenAI 那批大约三百到四百项结果里，有两篇推进了他和同事干了一两年的同类问题，平均每题不到三小时。Justin 说今年夏天模型跨过他的水平线，已经能批量写出够格投学习理论会议的论文；他所在的理论计算机顶会投稿大约翻倍。Scott 因为发得太多，被 arXiv 限制上传。Dan 说产出翻倍、再翻倍，体系像在崩溃。Scott 的反驳是这集的第一刀：这是现有机构被机会压得喘不过气，不是学术从根本上出错。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;真正分开的是两条前沿，不是人能不能跑赢机器。&lt;/strong&gt; Ittai 用 Bill Thurston 1994 年的文章划出「发现前沿」和「人类理解前沿」。过去两条绑在一起：人先懂，才能发现。最近半年，机器可以先交出逻辑上成立的证明，人在后面追着读懂。Lean 能担保推理链没断，不能替你核对它形式化的那句，是不是论文里用人话写的那句主张。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;十亿页证明是思想实验，不是已经发生的事。&lt;/strong&gt; Dan 问：如果模型解开 P 对 NP，证明长达十亿页，机器验过、人永远读不懂，这还算数学吗？他同时说，眼下模型吐出来的证明人还看得懂，它目前仍是工具。真走到那一步，数学家会更像拿着望远镜的天体物理学家：答案在那儿，工作变成观察、压缩、讲清楚。Dan 补了一句，十亿页反而是以后几个世纪的理解工作。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;被抽走的是「我是第一个」的那层快乐，不是「我想明白了」。&lt;/strong&gt; Ittai 把研究的快乐拆成两层。第一层是把证明压缩干净的通透感，哪怕三个月后自己重证一遍，爽感还在。第二层是抢在全宇宙所有机器之前撞线。后者会变稀，甚至改写成「我是第一个真正理解它的人」。只为撞线而做研究的人会很难受；为了想明白、讲给同行、在前人肩膀上盖楼的人，第一层还在。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;执行变便宜之后，篇数和硬啃都在贬值。&lt;/strong&gt; Dan 的招聘思想实验：一个人用提示跑出一百篇，自己没写也没发明；另一个人四年博士自己解出两道难题。这是思想实验，戳中的是尺子。两位教授把还值钱的能力收成两样：挑题的品味和视野，以及把晦涩结果讲到同行共同体愿意相信。课堂也从防作弊，转到还该教什么：少抠底层细节、把问题野心往上拉、人机一起做仍强过单干。人如果看不懂前沿，就失去坐在桌边做价值判断的资格。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;所以「需要更多数学家」有条件，不是安慰。&lt;/strong&gt; Scott 自己两道做了十几年、二十几年的旧题，同一套模型解开了 2007 年那道，2004 年那道几乎不动。模型不是万能预言机。证明 P 不等于 NP，现有老办法已经被证明走不通，得有新思路。他的推断是：发现新结果的供给被推高之后，理解、整理、画成地图、教给下一代的工作量一起涨。好问题的定义，怀尔斯那句：不看出题有多难，看它能生出多少新数学。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;数字都是节目口述或转述：两年、一小时、不到三小时、三百到四百项、投稿翻倍、五个月内能为普通理论计算机论文的主定理生成 Lean 证明、十亿页、一百篇对两道题、2004 与 2007。条件写在每一条后面。GPT 五点五、五点六是嘉宾印象里的型号说法，不是本节目核验过的产品名单。「解出千年大奖难题」按确认稿不升格成定论。&lt;/p&gt;
+&lt;h2&gt;1. 课程导读&lt;/h2&gt;
+&lt;p&gt;这一集顺着五个问题讲：学术产量失控之后，崩的是审稿系统还是机会本身；发现和对错为什么会跟人类理解拆开；被抽走的快乐在哪一层；招人和教学改看什么；同一套模型为什么只帮上一半，以及为什么嘉宾反而说未来需要更多数学家。听完可以拿去看任何一个知识行业：生成答案的成本往下掉的时候，验真、拆透、讲到别人信服，会变得更贵。&lt;/p&gt;
+&lt;h2&gt;2. 访谈嘉宾&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;主持：Robert Hackett，a16z Frontier 特稿编辑。&lt;/li&gt;
+&lt;li&gt;Ittai Abraham，计算机科学家，a16z 研究合伙人。讲了自己卡住大约两年的度量空间嵌入题，以及发现前沿和人类理解前沿。&lt;/li&gt;
+&lt;li&gt;Dan Boneh，斯坦福应用密码学教授，a16z 高级研究顾问。讲了论文难读、十亿页思想实验、招聘时的一百篇对两道题，以及电脑能解不夺走钻研的快乐。&lt;/li&gt;
+&lt;li&gt;Scott Duke Kominers，哈佛商学院教授，a16z Frontier 研究同事。反驳「崩溃」，讲了 arXiv 限流、2004 与 2007 两道旧题，以及未来需要更多数学家。&lt;/li&gt;
+&lt;li&gt;Justin Thaler，乔治城大学计算机系副教授。讲了今年夏天的能力跳跃、顶会投稿大约翻倍，以及说服同行共同体比多写一篇证明更费时间。&lt;/li&gt;
+&lt;li&gt;原片：&lt;a href="https://a16z.com/podcast/if-ai-can-do-the-math-what-do-the-mathematicians-do/"&gt;a16z Podcast 页面&lt;/a&gt;；视频 &lt;a href="https://www.youtube.com/watch?v=KPIY2W4mphI"&gt;YouTube&lt;/a&gt;。书面整理见 &lt;a href="https://a16zfrontier.com/posts/article/ai-math-human-why/"&gt;Why do math when AI can?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;3. 主要话题时间线&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;&lt;tr&gt;&lt;th&gt;时间&lt;/th&gt;&lt;th&gt;话题&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;00:06&lt;/td&gt;&lt;td&gt;开场：欢迎回来，发声。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;00:17&lt;/td&gt;&lt;td&gt;课程导读：把两年卡题被一小时推进，和一份十亿页、人读不懂的证明，摆在同一场对谈里。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;01:57&lt;/td&gt;&lt;td&gt;五个问题：学术体系是崩溃还是被机会压住；发现和对错为什么跟理解拆开；被抽走的是哪一层快乐；一百篇对两道题怎么招人；同一套模型为什么只帮上一半。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;03:34&lt;/td&gt;&lt;td&gt;速度失控：度量空间嵌入被一小时推进，顶会投稿大约翻倍，arXiv 开始限流。好看的数字只覆盖那一批特定问题。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;07:59&lt;/td&gt;&lt;td&gt;发现前沿和人类理解前沿分开。Lean 能验逻辑链没断，不能替你核对它有没有偷换论文里的那句主张。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;14:01&lt;/td&gt;&lt;td&gt;十亿页证明仍是思想实验。数学家会更像拿望远镜的人：把机器验过的结果压缩到人能懂。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;15:24&lt;/td&gt;&lt;td&gt;数学家的暗夜：备好的酒没开成，苦熬的题被收进奖杯袋。可以悲痛，三年前的学术世界回不去了。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;16:53&lt;/td&gt;&lt;td&gt;两层快乐：想明白还在；「我是第一个撞线」会被稀释。电脑能解这道题，不夺走你钻研它的快乐。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;18:56&lt;/td&gt;&lt;td&gt;招人：一百篇提示论文对上自己啃下的两道题。篇数和硬啃都在贬值，值钱的是挑题和把结果讲到同行信服。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;21:11&lt;/td&gt;&lt;td&gt;课堂三条：少抠底层细节，把问题野心往上拉，人机一起做仍然强过任何一方单干。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;23:34&lt;/td&gt;&lt;td&gt;边界：同一套模型解开 2007 年的旧题，2004 年的题几乎不动。P 不等于 NP 需要新思路，不是旧办法的排列组合。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;25:43&lt;/td&gt;&lt;td&gt;未来需要更多数学家：新结果的供给涨上去之后，理解、整理、教学和转译的工作量一起涨。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;27:01&lt;/td&gt;&lt;td&gt;主题升华：裂缝是产出速度甩开理解速度；提速数字要连同条件一起听；托住一个人的是品味、挑题，以及快乐放在哪一层。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;28:37&lt;/td&gt;&lt;td&gt;订阅：继续收听筛选过的全球人工智能商业访谈和课程，把表达练成肌肉记忆。&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;本期时长 29:15。&lt;/p&gt;
+
+&lt;h2&gt;4. 延伸阅读&lt;/h2&gt;
+&lt;h3&gt;影视种草&lt;/h3&gt;
+&lt;p&gt;本期点名的影视只有一部。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;《心灵捕手》Good Will Hunting（1997）&lt;/strong&gt;。格斯·范·桑特导演，马特·达蒙、罗宾·威廉姆斯主演。清洁工威尔在麻省理工的黑板上解出别人放在那儿的数学题。节目用它当「孤胆天才」剧本：听众容易以为眼下是人类数学家对人工智能，像一个人独自打完整场。四位学者拆的就是这个剧本。怀尔斯证费马大定理也不是一个人关在阁楼里从头到尾无援，初稿有一处缺陷，后来和泰勒一起补上，底下还有前人几百年的垫层。看这部电影，是为了看见节目要拿掉的那个镜头，不是为了学一套解题方法。&lt;a href="https://www.imdb.com/title/tt0119217/"&gt;IMDb&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;卡斯帕罗夫 1997 年输给深蓝，是一场国际象棋人机对局，不是片子。Dan 用它说明：人下不过机器之后，下棋的人反而更多。节目没有推荐一部关于这场对局的电影。&lt;/p&gt;
+&lt;h3&gt;本期点名的数学问题&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;度量空间嵌入（metric space embedding）。&lt;/strong&gt; 把一个带距离的空间装进另一个空间，尽量不把原来的距离关系扭坏。Ittai 说自己有的题卡了大约两年，模型大约一小时做出非常实质的推进；OpenAI 那批结果里有两篇推进了同类问题。边界：他说的是这一批特定问题，不是所有数学难题都能三小时做完。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;费马大定理。&lt;/strong&gt; n 大于 2 时，x 的 n 次方加 y 的 n 次方等于 z 的 n 次方，没有正整数解。安德鲁·怀尔斯给出证明；节目强调初稿有细微缺陷，后来与理查德·泰勒一起补齐。费马在书页边写「我有个绝妙证明，可惜空白太小」，是历史典故。Dan 的玩笑是：费马活在今天，可以在页边留下 Lean 证明的校验指纹，甚至附一个零知识证明，说我证对了但不把过程给你。这是冷笑话，不是费马当时做了这件事。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;P 对 NP。&lt;/strong&gt; 粗略说：有些题给你一个答案，很容易验对错，但没有已知的通用快算法把每道题都解出来。它是理论计算机里最重的未解问题之一。节目里它出现两次。一次是 Dan 的思想实验：假如证明长达十亿页且人读不懂，数学还剩什么；他声明现在还没走到这一步。一次是 Justin 的边界：想证明 P 不等于 NP，数学家已经证明现有的一批老办法走不通，必须有新思路。模型如果还在旧材料里排列组合，能不能跳出这道围栏，节目说谁都不知道。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;朗道-西格尔零点。&lt;/strong&gt; 数论里关于某一类 L 函数是否存在这类零点的问题。原片转写听起来像 Landau's Eagle zeros，确认稿订正为朗道-西格尔零点，不把它升格成「本节目重新核验过的证明」。Scott 说 OpenAI 公布一份相关证明后，数学家在社交媒体上你砍一刀、我改一步，把冗长论证简化到大约三页、靠一个很漂亮的构造撑住。节目用它说明：机器吐出结果之后，人类社区的理解工作会变得更热闹，而不是散场。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scott 的两道旧题，节目没有给出题名。&lt;/strong&gt; 一道从 2004 年断断续续做到现在，每出一个新模型他就拿去试，几乎毫无进展。另一道从 2007 年开始，最近被同一套模型解开。他写信给几位从未谋面、但多年关注这道题的学者，对方回信很激动。Show Notes 不补造题目名称。它在节目里的用处是边界：强，但不是百发百中。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;汤普森群 F 的顺从性（amenability of Thompson's group F）。&lt;/strong&gt; 口播没有念出这个名字，收成了「备好威士忌、题被顺手解掉」。对应的是 Steven Strogatz 2026-10-25 发表在《大西洋月刊》的《A Mathematician Reads the AI Future》。文中康奈尔逻辑学家 Justin Moore 做了大约十九年的题，是汤普森群 F 是否顺从；他 2010 年在马赛吕米尼买的是一瓶 XO 干邑，打算等证明被同行共同看懂再开。斯特罗加茨用犀牛头标本写 OpenAI 一次公布几百项结果时的观感。口播写成苏格兰威士忌，是讲解收束，不是另一件事。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;国际数学奥林匹克是竞赛，不是一道研究题。节目用它拆掉旧印象：人工智能做数学，不等于去年拿一块奥赛金牌。&lt;/p&gt;
+&lt;p&gt;另外两篇可以离开这期访谈去看的原文：Bill Thurston，&lt;a href="https://arxiv.org/abs/math/9404236"&gt;On Proof and Progress in Mathematics&lt;/a&gt;（1994），发现前沿和理解前沿的出处；Steven Strogatz 上文，威士忌故事的出处。年轻数学家的博客《数学的暗夜》，确认稿记了 Kerwin / Kirwin 两种拼写，未核到稳定原文，这里不附链接。&lt;/p&gt;
+&lt;h2&gt;5. 听友群&lt;/h2&gt;
+&lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。下方二维码在海报上标的是 12 月 6 日前有效。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 11:45:00 +0800</pubDate>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-085.mp3" type="audio/mpeg" length="28080212" />
+      <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-085.mp3</guid>
+      <itunes:duration>29:15</itunes:duration>
+      <itunes:title>EP 45.如果人工智能已经能做顶尖数学了，数学家以后还干啥？｜a16z</itunes:title>
+      <itunes:subtitle>别把这场巨变看成人和机器赛跑。产出速度甩开了人类理解速度；吓人的提速都有边界；执行变便宜之后，值钱的是挑题、讲清楚，以及你把快乐放在哪一层。</itunes:subtitle>
+      <itunes:summary>别把这场巨变看成人和机器赛跑。产出速度甩开了人类理解速度；吓人的提速都有边界；执行变便宜之后，值钱的是挑题、讲清楚，以及你把快乐放在哪一层。</itunes:summary>
+    </item>
     <item>
       <title>EP 44.Dan Koe 告别「智力肥胖」：怎样用项目、第二大脑和AI练出原创思考？</title>
       <link>https://joycenotebook.github.io/joyce-podcast/ep-084.html</link>
@@ -92,8 +171,7 @@
 &lt;/ul&gt;
 &lt;h2&gt;5. 听友群&lt;/h2&gt;
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。下方二维码 12月6日前有效。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;
-</description>
+&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;</description>
       <pubDate>Fri, 04 Dec 2026 20:24:27 +0800</pubDate>
       <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-084.mp3" type="audio/mpeg" length="41224603" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-084.mp3</guid>
@@ -149,8 +227,7 @@
 &lt;/ul&gt;
 &lt;h2&gt;5. 听友群&lt;/h2&gt;
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。下方二维码 12月6日前有效。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;
-</description>
+&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;</description>
       <pubDate>Wed, 02 Dec 2026 15:10:23 +0800</pubDate>
       <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-083.mp3" type="audio/mpeg" length="44118431" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-083.mp3</guid>
@@ -209,8 +286,7 @@
 &lt;/ul&gt;
 &lt;h2&gt;5. 听友群&lt;/h2&gt;
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。下方二维码 12月6日前有效。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;
-</description>
+&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;</description>
       <pubDate>Mon, 30 Nov 2026 16:39:52 +0800</pubDate>
       <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-082.mp3" type="audio/mpeg" length="43309711" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-082.mp3</guid>
@@ -271,8 +347,7 @@
 
 &lt;h2&gt;5. 听友群&lt;/h2&gt;
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。下方二维码 12月6日前有效。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;
-</description>
+&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep081-20261129.png" alt="加入好事发声听友群（12月6日前有效）" /&gt;&lt;/p&gt;</description>
       <pubDate>Wed, 25 Nov 2026 22:00:33 +0800</pubDate>
       <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-081.mp3" type="audio/mpeg" length="43962092" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-081.mp3</guid>
