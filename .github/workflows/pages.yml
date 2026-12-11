@@ -24,8 +24,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
-      - name: Stage site without git metadata
-        run: rsync -a --exclude .git --exclude _site ./ _site/
+      - name: Stage site under the 1 GB Pages limit
+        run: python3 .github/workflows/stage_site.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
