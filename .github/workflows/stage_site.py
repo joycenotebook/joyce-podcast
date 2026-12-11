@@ -29,7 +29,7 @@ def keep_files():
     import json
 
     data = json.loads((ROOT / "episodes.json").read_text(encoding="utf-8"))
-    keep = {"intro.mp3"}
+    keep = set()
     for episode in data["episodes"]:
         published = episode.get("pub_date") or ""
         if published >= CUTOFF and episode.get("file"):
