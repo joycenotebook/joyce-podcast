@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>发声 Taste, Out loud</title>
+    <link>https://joycenotebook.github.io/joyce-podcast/</link>
+    <atom:link href="https://joycenotebook.github.io/joyce-podcast/feed-xhs.xml" rel="self" type="application/rss+xml" />
+    <description>用 AI 时代最好的双语内容，练你自己的表达质感。筛选全球 AI 商业访谈和产业课，中英分轨精读，听完带走一句站得住的判断，和可以反复用的行业表达。</description>
+    <language>zh-cn</language>
+    <itunes:author>Joyce</itunes:author>
+    <itunes:owner>
+      <itunes:name>Joyce</itunes:name>
+      <itunes:email>lijiexin2010@163.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:subtitle>用双语内容练表达。发声 Taste, Out loud，和希望低阻力输入、高质感表达的朋友，一起打磨输入输出系统。</itunes:subtitle>
+    <itunes:summary>用 AI 时代最好的双语内容，练你自己的表达质感。筛选全球 AI 商业访谈和产业课，中英分轨精读，听完带走一句站得住的判断，和可以反复用的行业表达。</itunes:summary>
+    <itunes:category text="Technology" />
+    <itunes:category text="Business" />
+    <itunes:image href="https://joycenotebook.github.io/joyce-podcast/cover-20260920-v2.jpg" />
+    <image>
+      <url>https://joycenotebook.github.io/joyce-podcast/cover-20260920-v2.jpg</url>
+      <title>发声 Taste, Out loud</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/</link>
+    </image>
+    <item>
+      <title>EP 46.百人小播客赢过 50 万阅读头版：硅谷最抢手公关操盘手，重塑 AI 时代的品牌叙事权</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-086.html</link>
+      <description>【欢迎订阅】 这一期精讲 David Senra 对谈露露（Lulu Cheng Meservey）。她一天公关都没干过，后来却成了硅谷最抢手的传播顾问，主张绕开媒体，直接走到真正要打动的人面前。 🎧 本期你会听到： 传统公关为什么没了脉搏 为什么一百听众的小播客，能打赢五十万阅读的大报头版 人工智能招人恨的时候，好故事该把谁当主角 满屏造假时，「美感」为什么成了防伪标签 事实之间那段空白，你不填，别人会怎样替你瞎填 带走几句判断： 别</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-086.mp3" type="audio/mpeg" length="59198117" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-086.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 01:22:16 +0800</pubDate>
+      <itunes:duration>41:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 这一期精讲 David Senra 对谈露露（Lulu Cheng Meservey）。她一天公关都没干过，后来却成了硅谷最抢手的传播顾问，主张绕开媒体，直接走到真正要打动的人面前。 🎧 本期你会听到： 传统公关为什么没了脉搏 为什么一百听众的小播客，能打赢五十万阅读的大报头版 人工智能招人恨的时候，好故事该把谁当主角 满屏造假时，「美感」为什么成了防伪标签 事实之间那段空白，你不填，别人会怎样替你瞎填 带走几句判断： 别</itunes:summary>
+    </item>
+    <item>
+      <title>EP 45.如果人工智能已经能做顶尖数学了，数学家以后还干啥？｜a16z</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-085.html</link>
+      <description>【欢迎订阅】 原文：a16z Frontier Show，《If AI Can Do the Math, What Do the Mathematicians Do?》。主持 Robert Hackett。嘉宾 Ittai Abraham、Dan Boneh、Scott Duke Kominers、Justin Thaler。原片约一个半小时，2026-11-28 发布。 定位：如果人工智能已经能做顶尖数学了，数学家以后还干啥？这一集不</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-085-v2.mp3" type="audio/mpeg" length="29727118" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-085-v2.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 11:45:00 +0800</pubDate>
+      <itunes:duration>30:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 原文：a16z Frontier Show，《If AI Can Do the Math, What Do the Mathematicians Do?》。主持 Robert Hackett。嘉宾 Ittai Abraham、Dan Boneh、Scott Duke Kominers、Justin Thaler。原片约一个半小时，2026-11-28 发布。 定位：如果人工智能已经能做顶尖数学了，数学家以后还干啥？这一集不</itunes:summary>
+    </item>
+    <item>
+      <title>EP 44.Dan Koe 告别「智力肥胖」：怎样用项目、第二大脑和AI练出原创思考？</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-084.html</link>
+      <description>【欢迎订阅】 原文：Dan Koe 三期内容——《How to Learn Anything 10x Faster Than Anyone Else》《How to Learn Anything 10x Faster With AI》《How to Become an Original Thinker》。现行 YouTube 官方标题与稿中引题如有出入，见第 2 节说明。 定位：这一集顺着他这三篇原话，先拆「学习与思考」：为什么你学了那</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-084.mp3" type="audio/mpeg" length="41224603" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-084.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 20:24:27 +0800</pubDate>
+      <itunes:duration>28:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 原文：Dan Koe 三期内容——《How to Learn Anything 10x Faster Than Anyone Else》《How to Learn Anything 10x Faster With AI》《How to Become an Original Thinker》。现行 YouTube 官方标题与稿中引题如有出入，见第 2 节说明。 定位：这一集顺着他这三篇原话，先拆「学习与思考」：为什么你学了那</itunes:summary>
+    </item>
+    <item>
+      <title>EP 43.重听巴菲特2001佐治亚大学商学院问答：汽车和航空改变世界，为什么股东却亏光了</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-083.html</link>
+      <description>【欢迎订阅】 原文：Warren Buffett 于 2001.07.18 在佐治亚大学特里商学院（Terry College of Business）Terry Leadership Speaker Series 的现场问答。公开可访问的影像，是特里商学院官方 YouTube 频道发布的《Warren Buffett, Chairman, Berkshire Hathaway Investment Group | Terry Lead</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-083.mp3" type="audio/mpeg" length="44118431" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-083.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 15:10:23 +0800</pubDate>
+      <itunes:duration>30:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 原文：Warren Buffett 于 2001.07.18 在佐治亚大学特里商学院（Terry College of Business）Terry Leadership Speaker Series 的现场问答。公开可访问的影像，是特里商学院官方 YouTube 频道发布的《Warren Buffett, Chairman, Berkshire Hathaway Investment Group | Terry Lead</itunes:summary>
+    </item>
+    <item>
+      <title>EP 42.Dan Koe 详细版博主起号揭秘： 怎样从0-1做到十万订阅</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-082.html</link>
+      <description>【欢迎订阅】 原文：Dan Koe 两期内容——The Koe Cast《How To Build An Audience With Zero Followers (6 Beginner Strategies)》，以及 YouTube 现行标题为《How I'd Go From 0 To 100,000 Subscribers On YouTube In 2024》的一期（稿中引作 If I Started a YouTube Chan</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-082.mp3" type="audio/mpeg" length="43309711" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-082.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 16:39:52 +0800</pubDate>
+      <itunes:duration>30:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 原文：Dan Koe 两期内容——The Koe Cast《How To Build An Audience With Zero Followers (6 Beginner Strategies)》，以及 YouTube 现行标题为《How I'd Go From 0 To 100,000 Subscribers On YouTube In 2024》的一期（稿中引作 If I Started a YouTube Chan</itunes:summary>
+    </item>
+    <item>
+      <title>EP 41.餐饮业年倒闭15%，它的软件留存却高到离谱：拆解Toast｜Business Breakdowns</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-081.html</link>
+      <description>【欢迎订阅】 原文：《Business Breakdowns》EP.247 · Toast: Sticky SaaS。主持人 Matt Reustle，嘉宾 Sean Barrett，Counter Global 创始人、Managing Partner（官方引言亦称 CIO）。Sean 把自己基金百分之十五的重仓，押在了 Toast 上。 定位：这一集顺着《Business Breakdowns》第247期，一口气拆解 Toast。一</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-081.mp3" type="audio/mpeg" length="43962092" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-081.mp3</guid>
+      <pubDate>Wed, 25 Nov 2026 22:00:33 +0800</pubDate>
+      <itunes:duration>30:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 原文：《Business Breakdowns》EP.247 · Toast: Sticky SaaS。主持人 Matt Reustle，嘉宾 Sean Barrett，Counter Global 创始人、Managing Partner（官方引言亦称 CIO）。Sean 把自己基金百分之十五的重仓，押在了 Toast 上。 定位：这一集顺着《Business Breakdowns》第247期，一口气拆解 Toast。一</itunes:summary>
+    </item>
+    <item>
+      <title>EP 40.时隔一月再盘点个人智能体赛道，亲测147款：新产品会购物、会规划、会八卦｜a16z</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-080.html</link>
+      <description>原文：播客《a16z Podcast》EP.1249 · The New AI Agents That Shop, Plan, and Gossip。主持人 Anish Acharya，对谈 a16z 合伙人 Josh Elman，以及 Assistant Benchmark 创作者 David Pawlan。定位：个人人工智能助手不是赢家通吃的效率工具，赛道正在按生活的不同侧面裂开；拉开差距的是判断力和记忆，不是再堆一个全能管家。 带</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-080-v2.mp3" type="audio/mpeg" length="30870956" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-080-v2.mp3</guid>
+      <pubDate>Mon, 23 Nov 2026 18:42:42 +0800</pubDate>
+      <itunes:duration>32:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>原文：播客《a16z Podcast》EP.1249 · The New AI Agents That Shop, Plan, and Gossip。主持人 Anish Acharya，对谈 a16z 合伙人 Josh Elman，以及 Assistant Benchmark 创作者 David Pawlan。定位：个人人工智能助手不是赢家通吃的效率工具，赛道正在按生活的不同侧面裂开；拉开差距的是判断力和记忆，不是再堆一个全能管家。 带</itunes:summary>
+    </item>
+    <item>
+      <title>EP 39.Portrait Analytics 联合创始人David Plon｜人工智能怎样帮助投资研究</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-079.html</link>
+      <description>【欢迎订阅】 原文：《Business Breakdowns》EP.240 · How Investors Are Using AI。主持人 Matt Reustle，嘉宾 David Plon，Portrait Analytics 联合创始人。Portrait 是一家面向投资机构做人工智能研究工具的公司；David 此前自己也做过投资研究。 定位：这一集讲投资研究该怎样使用人工智能。今天分成两部分来读。两部分展开之前，先明确一个前提：</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-079.mp3" type="audio/mpeg" length="37218860" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-079.mp3</guid>
+      <pubDate>Fri, 20 Nov 2026 23:31:55 +0800</pubDate>
+      <itunes:duration>25:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 原文：《Business Breakdowns》EP.240 · How Investors Are Using AI。主持人 Matt Reustle，嘉宾 David Plon，Portrait Analytics 联合创始人。Portrait 是一家面向投资机构做人工智能研究工具的公司；David 此前自己也做过投资研究。 定位：这一集讲投资研究该怎样使用人工智能。今天分成两部分来读。两部分展开之前，先明确一个前提：</itunes:summary>
+    </item>
+    <item>
+      <title>EP 38.打造投资超级智能｜Rogo 创始人 Gabe Stengel</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-078.html</link>
+      <description>【欢迎订阅】 原文：《Invest Like the Best》EP.492 · Building Investing Superintelligence。主持人 Patrick O'Shaughnessy，嘉宾 Gabe Stengel，Rogo 创始人兼首席执行官。Rogo 是一家给金融机构用的投资人工智能平台，把分析、尽调、材料与交易工作流接到模型上，服务买卖公司、撮合交易的人。 定位：这一集听的是，怎么把投资超级智能做成机构敢用</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-078.mp3" type="audio/mpeg" length="46868012" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-078.mp3</guid>
+      <pubDate>Wed, 18 Nov 2026 17:47:04 +0800</pubDate>
+      <itunes:duration>32:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 原文：《Invest Like the Best》EP.492 · Building Investing Superintelligence。主持人 Patrick O'Shaughnessy，嘉宾 Gabe Stengel，Rogo 创始人兼首席执行官。Rogo 是一家给金融机构用的投资人工智能平台，把分析、尽调、材料与交易工作流接到模型上，服务买卖公司、撮合交易的人。 定位：这一集听的是，怎么把投资超级智能做成机构敢用</itunes:summary>
+    </item>
+    <item>
+      <title>EP 37.搜索广告为什么这么赚钱，这套赚钱能力到了人工智能时代还能不能延续？</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-077.html</link>
+      <description>原文：播客《Acquired》谷歌三部曲《Google》《Alphabet Inc.》《Google: The AI Company》，主持人 Ben Gilbert、David Rosenthal。定位：搜索广告为什么能持续收到钱；这套赚钱能力到了人工智能改变产品形态之后，还能不能同样成立。 带走三句判断：真正付钱的人主要是广告客户，不是搜索的使用者。安卓、Chrome、地图更多是在保护和加厚广告生意；YouTube 已经有自己的收入</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-077.mp3" type="audio/mpeg" length="37417388" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-077.mp3</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>38:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>原文：播客《Acquired》谷歌三部曲《Google》《Alphabet Inc.》《Google: The AI Company》，主持人 Ben Gilbert、David Rosenthal。定位：搜索广告为什么能持续收到钱；这套赚钱能力到了人工智能改变产品形态之后，还能不能同样成立。 带走三句判断：真正付钱的人主要是广告客户，不是搜索的使用者。安卓、Chrome、地图更多是在保护和加厚广告生意；YouTube 已经有自己的收入</itunes:summary>
+    </item>
+    <item>
+      <title>EP 36.Anthropic S-1：史上最伟大的生意？｜All In 第 295 集</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-075.html</link>
+      <description>【欢迎订阅】 原文：《All In Podcast》Episode 295 · Anthropic S-1 Shocker, Greatest Business Ever? Google's $500B Wipeout, Midterm Predictions。四位主持人：Jason Calacanis、Chamath Palihapitiya、David Friedberg、David Sacks。 定位：这一集是四人围着 Anthr</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-075.mp3" type="audio/mpeg" length="57164588" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-075.mp3</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>39:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 原文：《All In Podcast》Episode 295 · Anthropic S-1 Shocker, Greatest Business Ever? Google's $500B Wipeout, Midterm Predictions。四位主持人：Jason Calacanis、Chamath Palihapitiya、David Friedberg、David Sacks。 定位：这一集是四人围着 Anthr</itunes:summary>
+    </item>
+    <item>
+      <title>EP 35.哪个Personal Agent 更好用，取决于架构是否匹配你要它做什么｜Stances 综评</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-076.html</link>
+      <description>【欢迎订阅】 本期不是单期英文播客内容精讲，而是基于「个人智能体好不好用，到底是看产品名字，还是看架构配不配你手头的任务？」这一问题，由 Stances 帮忙筛选出的六个播客来源相关论点（Opinion Analysis Report，2026.11.06）。 定位：真正好用的个人智能体，更取决于架构与任务匹配，而不是单一产品名。实用性来自三件事：接触真实工作环境，保留个人上下文，把任务拆成可持续执行的流程。分歧不在它有没有用，而在该让</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-076.mp3" type="audio/mpeg" length="47786732" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-076.mp3</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>33:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 本期不是单期英文播客内容精讲，而是基于「个人智能体好不好用，到底是看产品名字，还是看架构配不配你手头的任务？」这一问题，由 Stances 帮忙筛选出的六个播客来源相关论点（Opinion Analysis Report，2026.11.06）。 定位：真正好用的个人智能体，更取决于架构与任务匹配，而不是单一产品名。实用性来自三件事：接触真实工作环境，保留个人上下文，把任务拆成可持续执行的流程。分歧不在它有没有用，而在该让</itunes:summary>
+    </item>
+    <item>
+      <title>EP 34.明明 AI 有问必答，我怎么还总是信息焦虑？｜Stances 综评</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-069.html</link>
+      <description>【欢迎订阅】 本期不是单期英文播客内容精讲，而是基于「明明 AI 有问必答，我怎么还总是信息焦虑？」这一问题，由 Stances 帮忙筛选出的六个播客来源相关论点（Opinion Analysis Report，2026.11.07）。 定位：答案变多不等于判断力变强；真正稀缺的是提问、筛选、理解边界并把输出变成行动；信息焦虑常来自失控感、替代感与误解；AI 主动用才减压。 带走几句判断：答案变便宜之后，拉开差距的是会不会提问、会不会放</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-069.mp3" type="audio/mpeg" length="31269356" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-069.mp3</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>21:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>【欢迎订阅】 本期不是单期英文播客内容精讲，而是基于「明明 AI 有问必答，我怎么还总是信息焦虑？」这一问题，由 Stances 帮忙筛选出的六个播客来源相关论点（Opinion Analysis Report，2026.11.07）。 定位：答案变多不等于判断力变强；真正稀缺的是提问、筛选、理解边界并把输出变成行动；信息焦虑常来自失控感、替代感与误解；AI 主动用才减压。 带走几句判断：答案变便宜之后，拉开差距的是会不会提问、会不会放</itunes:summary>
+    </item>
+    <item>
+      <title>EP 33.增长｜增长先是信任问题：Lovable 增长负责人怎么拆渠道、测试与变现</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-068.html</link>
+      <description>原文：20VC · 20Growth 特辑（嘉宾 Elena Verna，Lovable 增长负责人；主持人 Harry Stebbings）。定位：AI／Agent 时代增长先是信任问题；MLP、创始人社交、全员公开构建与蜂群互推做成获客发动机；付费买量后置；激活／日更＋tier one／变现分环节看。 带走几句判断：增长现在首先是信任问题，不是渠道技巧空转。信任建起来才是获客发动机；第一年把付费当主引擎是死亡陷阱，眼前先看回收期。免</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-068.mp3" type="audio/mpeg" length="38803436" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-068.mp3</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>26:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>原文：20VC · 20Growth 特辑（嘉宾 Elena Verna，Lovable 增长负责人；主持人 Harry Stebbings）。定位：AI／Agent 时代增长先是信任问题；MLP、创始人社交、全员公开构建与蜂群互推做成获客发动机；付费买量后置；激活／日更＋tier one／变现分环节看。 带走几句判断：增长现在首先是信任问题，不是渠道技巧空转。信任建起来才是获客发动机；第一年把付费当主引擎是死亡陷阱，眼前先看回收期。免</itunes:summary>
+    </item>
+    <item>
+      <title>EP 32.Spotify 首席执行官 Daniel Ek</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-067.html</link>
+      <description>原文：Acquired · Spotify CEO Daniel Ek（嘉宾 Daniel Ek；主持人 Ben Gilbert、David Rosenthal）。定位：从音乐分发做成音频公司；播客靠广告支持、有声书靠内容付费；经营杠杆要建成广告网络才吃得到；先饱和瑞典与英国，而不是第一天全球化。 带走几句判断：音频公司不是给音乐 App 贴上播客标签，真正要复用的是同一套听的基础设施，并把新品类做进同一个 App。播客和有声书该对齐的</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-067.mp3" type="audio/mpeg" length="27637676" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-067.mp3</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>19:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>原文：Acquired · Spotify CEO Daniel Ek（嘉宾 Daniel Ek；主持人 Ben Gilbert、David Rosenthal）。定位：从音乐分发做成音频公司；播客靠广告支持、有声书靠内容付费；经营杠杆要建成广告网络才吃得到；先饱和瑞典与英国，而不是第一天全球化。 带走几句判断：音频公司不是给音乐 App 贴上播客标签，真正要复用的是同一套听的基础设施，并把新品类做进同一个 App。播客和有声书该对齐的</itunes:summary>
+    </item>
+    <item>
+      <title>EP 31.增长｜漏斗顶部流量已足够：Perplexity 首次激活盯三次查询，付费买量不当主引擎</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-043.html</link>
+      <description>原文：20VC with Harry Stebbings · Inside Perplexity’s Growth Machine: What Worked, What Did Not Work（E1226，嘉宾 Raman Malik，Perplexity 增长负责人）。定位：增长负责人管的是整条用户漏斗，不是投放预算；顶部流量已经够多时，第一刀常是早期激活与留存。 带走四句判断：获客大约八成靠口碑，合作分发比自己站在山顶喊更有效。第</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-043.mp3" type="audio/mpeg" length="35707820" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-043.mp3</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>37:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>原文：20VC with Harry Stebbings · Inside Perplexity’s Growth Machine: What Worked, What Did Not Work（E1226，嘉宾 Raman Malik，Perplexity 增长负责人）。定位：增长负责人管的是整条用户漏斗，不是投放预算；顶部流量已经够多时，第一刀常是早期激活与留存。 带走四句判断：获客大约八成靠口碑，合作分发比自己站在山顶喊更有效。第</itunes:summary>
+    </item>
+    <item>
+      <title>EP 30.增长｜谁会帮你拉新：Nikita Bier 的机会雷达、一校测试，和广告怎么铺进学校</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-042.html</link>
+      <description>原文：Lenny's Podcast · How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps（嘉宾 Nikita Bier，TBH / Gas）。定位：机会在扭曲路径上；测试先造密度；广告服务于一校同步；网络效应沟通产品要正视数据、押会邀请的年轻 cohort。 带走四句判断：增长的第一刀往往不是投放，而是看清人们已经在用什么</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-042.mp3" type="audio/mpeg" length="44793260" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-042.mp3</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>31:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>原文：Lenny's Podcast · How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps（嘉宾 Nikita Bier，TBH / Gas）。定位：机会在扭曲路径上；测试先造密度；广告服务于一校同步；网络效应沟通产品要正视数据、押会邀请的年轻 cohort。 带走四句判断：增长的第一刀往往不是投放，而是看清人们已经在用什么</itunes:summary>
+    </item>
+    <item>
+      <title>EP 29.Notion 联合创始人说他已经不写代码了：这一年，公司多了一个不睡觉的客户</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-041.html</link>
+      <description>原文：No Priors · From Coder to Manager: Navigating the Shift to Agentic Engineering with Notion Co-Founder Simon Last（嘉宾 Simon Last）。定位：客户名单多了一位 agent；Notion 站在别人模型上、把「能换」做成产品；夹层拼手艺；人从写代码挪到管 agent。 带走三句判断：付钱的仍是人，但产品还要伺候 ag</description>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-041.mp3" type="audio/mpeg" length="31473836" />
+      <guid isPermaLink="false">https://joycenotebook.github.io/joyce-podcast/audio/ep-041.mp3</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>21:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>原文：No Priors · From Coder to Manager: Navigating the Shift to Agentic Engineering with Notion Co-Founder Simon Last（嘉宾 Simon Last）。定位：客户名单多了一位 agent；Notion 站在别人模型上、把「能换」做成产品；夹层拼手艺；人从写代码挪到管 agent。 带走三句判断：付钱的仍是人，但产品还要伺候 ag</itunes:summary>
+    </item>
+  </channel>
+</rss>
