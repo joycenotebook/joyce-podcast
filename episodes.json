@@ -522,6 +522,20 @@
       "duration": 1858,
       "duration_mmss": "30:58",
       "size": 29727118
+    },
+    {
+      "id": "ep-087",
+      "title": "EP 47.a16z 创史揭秘：第一号员工亲述顶级风投怎么炼成",
+      "file": "ep-087.mp3",
+      "duration_sec": 2369,
+      "size_bytes": 37908524,
+      "desc": "a16z 第一号员工 Scott Kupor 亲述创史。红杉墙上挂着苹果、思科和谷歌，新基金拼历史战绩追不上，于是把好莱坞经纪人的方阵搬进沙丘路，造出「资本加加」。",
+      "pub_date": "2026-12-14T19:42:30+08:00",
+      "listed": true,
+      "duration": 2369,
+      "duration_mmss": "39:29",
+      "size": 37908524,
+      "guid": "https://joycenotebook.github.io/joyce-podcast/audio/ep-087.mp3"
     }
   ]
 }
