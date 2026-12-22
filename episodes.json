@@ -14,6 +14,20 @@
   "speaker_id": "voice-clone-6a89685731af54c9011c09c7",
   "episodes": [
     {
+      "id": "ep-090",
+      "title": "EP 50.不卖工具直接按结果收费：AI重写软件账本，老巨头为什么转不动身？ | Bret Taylor",
+      "file": "ep-090.mp3",
+      "duration_sec": 1738,
+      "size_bytes": 27806252,
+      "desc": "不卖工具直接按结果收费：AI重写软件账本，老巨头为什么转不动身？拆解 Bret Taylor 讲的四笔商业账：明牌赛道怎么赢、按结果收费怎么改估值、老牌软件公司为什么难转身，以及品牌入口和个人工作会怎么变。",
+      "pub_date": "2026-12-22T18:10:56+08:00",
+      "listed": true,
+      "duration": 1738,
+      "duration_mmss": "28:58",
+      "size": 27806252,
+      "guid": "https://joycenotebook.github.io/joyce-podcast/audio/ep-090.mp3"
+    },
+    {
       "id": "ep-089",
       "title": "EP 49.单挑OpenAI、Meta与xAI：一年估值百亿，零广告全免费怎么赚？ | Noah Shinn, Instinct",
       "file": "ep-089.mp3",

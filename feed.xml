@@ -26,7 +26,7 @@ Hosted by Joyce Li (8.5 yrs strategy &amp; commercial DD, Oxford visiting studen
 
 Bilingual editions available · Primary sources linked every episode · Facts separated from opinion. Collaborations &amp; Weekly Memo: WeChat LeedsLee2010</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:36:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:11:32 +0000</lastBuildDate>
     <generator>dai-kexing</generator>
     <itunes:owner>
       <email>lijiexin2010@163.com</email>
@@ -63,6 +63,89 @@ Bilingual editions available · Primary sources linked every episode · Facts se
       <link>https://joycenotebook.github.io/joyce-podcast/</link>
     </image>
     <item>
+      <title>EP 50.不卖工具直接按结果收费：AI重写软件账本，老巨头为什么转不动身？ | Bret Taylor</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-090.html</link>
+      <description>&lt;p&gt;【欢迎订阅】&lt;/p&gt;
+&lt;p&gt;这一期拆 The Logan Bartlett Show 对谈 Sierra 联合创始人兼首席执行官 Bret Taylor。智能体开始直接把活干完之后，软件不再只按人头卖效率。这一期沿着四笔商业账，拆开明牌赛道怎么赢、按结果收费怎么改估值、老牌软件公司为什么难转身，以及品牌入口和个人工作会怎么变。&lt;/p&gt;
+&lt;p&gt;🎧 本期你会听到：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;人工智能更像早期互联网还是移动时代，为什么抢先起跑反而写不进历史&lt;/li&gt;
+&lt;li&gt;智能体直接做完法律和客服工作之后，软件估值为什么不再只看提效&lt;/li&gt;
+&lt;li&gt;按结果收费之后，竞争会不会把价格打下来，客服又为什么能从成本中心变成留存入口&lt;/li&gt;
+&lt;li&gt;大客户年付一百万，十年后可能付到一千万，当年上线却可能先掉到二十万，老牌公司为什么按不下去&lt;/li&gt;
+&lt;li&gt;开发变便宜之后，企业为什么仍会买专业智能体，而不是自己造&lt;/li&gt;
+&lt;li&gt;个人智能体开始互相办事之后，品牌入口和普通人的工作会流向哪里&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;带走几句判断：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;明牌赛道里，先起跑写不进历史。&lt;br /&gt;搜索、电商、支付当年是明牌，今天的编程、客服、法律也是明牌。Inktomi 技术不弱，却把搜索授权给门户，错过了 AdWords。胜负在产品、卖法和多年执行。&lt;/li&gt;
+&lt;li&gt;按结果收费改的是估值尺子。&lt;br /&gt;Harvey 做的是法律工作本身，切的是法律服务和人力市场。离业务结果越近，越不容易被当成通用工具比价。没落地用好，就收不到钱。&lt;/li&gt;
+&lt;li&gt;客服可以从成本中心变成留存和增收的入口。&lt;br /&gt;电话从二十美元降到二十美分、再往两美分走之后，电信公司更该算留存和套餐升级。前提是结果算得清。&lt;/li&gt;
+&lt;li&gt;大厂造得出智能体，难的是当年收入先掉下去的那一段。&lt;br /&gt;Taylor 用整数举例：客户现在年付一百万，十年后可能付到一千万，当年上线却可能先掉到二十万。上市公司每个季度都要交成绩单。&lt;/li&gt;
+&lt;li&gt;个人这边，先把新工具用进日常。&lt;br /&gt;程序员正在从写软件的人，变成指挥代码生成机器的人。底层基本功仍然决定你能不能指挥智能体。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;1. 讲者与来源&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;【原节目】The Logan Bartlett Show&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=aABWOv2uMig"&gt;Bret Taylor: A New Class of Software Winners&lt;/a&gt;（2025.09.12）&lt;/p&gt;
+&lt;p&gt;Redpoint 投资人 Logan Bartlett 主持的长篇对谈节目。这一集聊人工智能怎样改写软件公司的市场、收费方式和商业模式。正片约 1 小时 9 分钟。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;【主持人】Logan Bartlett&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Redpoint Ventures 投资人，The Logan Bartlett Show 主持。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;【嘉宾】Bret Taylor&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Sierra 联合创始人兼首席执行官，OpenAI 董事会主席，前 Salesforce 联席首席执行官。更早创办 Quip，曾任 Facebook 首席技术官，在 Google 参与做出 Google Maps。&lt;/p&gt;
+&lt;h2&gt;2. ⏱️ 时间轴：&lt;/h2&gt;
+&lt;p&gt;00:00 手里有个年付一百万的大客户，新产品当年却可能先掉到二十万，你敢按下去吗？&lt;/p&gt;
+&lt;p&gt;先摆出软件公司换收费方式时的两难，再划出今天要拆的四笔账：明牌赛道怎么赢、按结果收费怎么改估值、老牌公司为什么难转身、品牌入口和个人工作会流向哪里。&lt;/p&gt;
+&lt;p&gt;02:02 人工智能更像早期互联网，为什么抢先起跑反而写不进历史？&lt;/p&gt;
+&lt;p&gt;AltaVista 先做搜索，后来写历史的是 Google。Inktomi 把搜索授权给门户，错过了 AdWords。今天的编程、客服、法律同样是明牌。Sierra 把高强度竞争写成公司价值观。&lt;/p&gt;
+&lt;p&gt;05:30 按结果收费之后，单通客服降价百倍怎么反而把盘子撑大了？&lt;/p&gt;
+&lt;p&gt;Harvey 切的是法律人力市场。按结果收费更像广告从按曝光走到按点击。电话变便宜之后，电信公司更该算留存和套餐升级，而不只是省外包费。&lt;/p&gt;
+&lt;p&gt;11:50 百万年费先跌成二十万，老牌软件大厂卡在了哪一关？&lt;/p&gt;
+&lt;p&gt;云软件可以还原成云上的数据库加流程，智能体接下来要接的正是这些流程。真正难过的是商业模式。企业落地还卡在二三十套老系统和合规上，所以出现驻场交付。Taylor 说，Sierra 超过一半客户年营收超过十亿美元，超过两成超过一百亿美元。&lt;/p&gt;
+&lt;p&gt;21:00 当智能体开始对聊，品牌入口和普通人的工作会去往哪儿？&lt;/p&gt;
+&lt;p&gt;个人已经更多直接问 Claude 或 ChatGPT。Taylor 和 Clay 打赌，哪一天智能体之间的对话会超过人与智能体对话的一半。品牌智能体要同时接待真人、其他智能体、应用和 WhatsApp。技术会改工作方式，不会把工作全部取消。&lt;/p&gt;
+&lt;p&gt;27:30 这期最后带走哪三条判断？&lt;/p&gt;
+&lt;p&gt;明牌赛道里先起跑不算护城河。按结果收费之后，客服可以变成留存和增收的入口。大厂和个人真正的分水岭，是敢不敢跨过转型的中间那一段。&lt;/p&gt;
+&lt;p&gt;时间以含片头成片为准；总时长 28:58。&lt;/p&gt;
+&lt;h2&gt;3. 延伸阅读&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=aABWOv2uMig"&gt;Bret Taylor: A New Class of Software Winners&lt;/a&gt;，本期拆解的英文原片。Bret Taylor 在这里讲了明牌赛道、按结果收费、商业模式换代和品牌智能体。&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://podcasts.apple.com/us/podcast/ep-150-bret-taylor-ceo-sierra-a-new-class-of-software-winners/id1606770839?i=1000726484995"&gt;Apple Podcasts：EP 150&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;访谈之后的公开动态。留存、毛利、获客成本，下面这些公开页都没有披露。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;2025.09.04，Sierra 宣布融资 3.5 亿美元、估值 100 亿美元。当时公司称，超过一半客户年营收超过十亿美元，超过两成超过一百亿美元。&lt;a href="https://sierra.ai/blog/theres-an-agent-for-that-and-it-runs-on-sierra"&gt;There's an agent for that&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;2026.10.30，公司称年度经常性收入超过 4 亿美元。&lt;a href="https://sierra.ai/blog/our-customers-ambition-is-accelerating-our-growth"&gt;Our customers' ambition is accelerating our growth&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;2026.11.23，公司宣布融资 17.5 亿美元、估值 300 亿美元。&lt;a href="https://sierra.ai/blog/series-f-30b"&gt;Building the digital front door&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;2026.12.11，Sierra 发布 Unity，让团队在自己的 harness 里改智能体。&lt;a href="https://sierra.ai/blog/unity"&gt;Unity: Bring your own harness&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;2026.12.15，Sierra 发布 Browser Tasks，让智能体在没有合适接口的后台里把事做完。&lt;a href="https://sierra.ai/blog/browser-tasks"&gt;Browser Tasks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;2026.12.15，韩国个人智能体 Pickle 采用 Sierra 与 Meta 公布的 Personal Agent Protocol。&lt;a href="https://sierra.ai/blog/pickle-joins-poppy"&gt;Pickle joins Poppy&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;2026.12.16，Asurion 与 Sierra 宣布互为优选合作伙伴。&lt;a href="https://www.asurion.com/press-releases/asurion-and-sierra-announce-preferred-partnership/"&gt;Asurion 新闻稿&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;本期提到的文章和规则：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;本·汤普森的聚合器理论。正文用它说明，个人智能体插进消费者和品牌之间之后，搜索和广告那套分发会跟着变。&lt;/li&gt;
+&lt;li&gt;美国会计准则第 606 号。正文用它说明，共性规则更新交给专业厂商摊成本、兜正确性，比每家公司自己重写更说得通。&lt;/li&gt;
+&lt;li&gt;Sierra 2024 年 12 月的按结果收费说明，以及 2026 年 6 月的复盘。具体单价原文没有公开。&lt;a href="https://sierra.ai/blog/outcome-based-pricing-for-ai-agents"&gt;Outcome-based pricing for AI agents&lt;/a&gt;；&lt;a href="https://sierra.ai/blog/outcomemaxxing"&gt;Outcomemaxxing&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;本期提到的影视：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;电影《记忆碎片》《星际穿越》。Taylor 用二十二岁的克里斯托弗·诺兰说明：当年拍得出《记忆碎片》，拍不出《星际穿越》，因为后者需要太多资金和门槛。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;4. 💬 本期互动&lt;/h2&gt;
+&lt;p&gt;如果客服电话从二十美元降到二十美分，你觉得品牌会把省下的钱继续砍成本，还是拿去多跟顾客说话、做留存和升级？&lt;/p&gt;
+&lt;p&gt;欢迎在评论区分享。&lt;/p&gt;
+&lt;h2&gt;5. 听友群&lt;/h2&gt;
+&lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。下方二维码 2026年12月25日前有效。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep089-20261225.jpg" alt="加入好事发声听友群（2026年12月25日前有效）" /&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 18:10:56 +0800</pubDate>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-090.mp3" type="audio/mpeg" length="27806252" />
+      <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-090.mp3</guid>
+      <itunes:duration>28:58</itunes:duration>
+      <itunes:title>EP 50.不卖工具直接按结果收费：AI重写软件账本，老巨头为什么转不动身？ | Bret Taylor</itunes:title>
+      <itunes:subtitle>不卖工具直接按结果收费：AI重写软件账本，老巨头为什么转不动身？拆解 Bret Taylor 讲的四笔商业账：明牌赛道怎么赢、按结果收费怎么改估值、老牌软件公司为什么难转身，以及品牌入口和个人工作会怎么变。</itunes:subtitle>
+      <itunes:summary>不卖工具直接按结果收费：AI重写软件账本，老巨头为什么转不动身？拆解 Bret Taylor 讲的四笔商业账：明牌赛道怎么赢、按结果收费怎么改估值、老牌软件公司为什么难转身，以及品牌入口和个人工作会怎么变。</itunes:summary>
+    </item>
+  <item>
       <title>EP 49.单挑OpenAI、Meta与xAI：一年估值百亿，零广告全免费怎么赚？ | Noah Shinn, Instinct</title>
       <link>https://joycenotebook.github.io/joyce-podcast/ep-089.html</link>
       <description>&lt;p&gt;【欢迎订阅】&lt;/p&gt;
@@ -1495,7 +1578,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-040.mp3" type="audio/mpeg" length="58878371" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-040.mp3" type="audio/mpeg" length="58878371" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-040.mp3</guid>
       <itunes:duration>40:53</itunes:duration>
       <itunes:title>EP 28.在美国个人付费订阅上，Claude 超过了 Gemini：a16z 第七版消费级 AI 百强精读</itunes:title>
@@ -1556,7 +1639,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-039.mp3" type="audio/mpeg" length="83405420" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-039.mp3" type="audio/mpeg" length="83405420" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-039.mp3</guid>
       <itunes:duration>57:55</itunes:duration>
       <itunes:title>EP 27.合上电脑它也不停：常驻 AI 同事，靠的不是更聪明，是一整圈工程</itunes:title>
@@ -1627,7 +1710,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-qr-20261014.png" alt="好事发声播客听友交流群二维码（10月21日前有效）" /&gt;&lt;/p&gt;</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-038.mp3" type="audio/mpeg" length="45337004" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-038.mp3" type="audio/mpeg" length="45337004" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-038.mp3</guid>
       <itunes:duration>31:29</itunes:duration>
       <itunes:title>EP 26.一个月做出 Grok Bot：给每个 AI 同事一台自己的云端电脑，再把多余的按钮删掉</itunes:title>
@@ -1699,7 +1782,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-037.mp3?resync=2026-10-12" type="audio/mpeg" length="76932332" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-037.mp3?resync=2026-10-12" type="audio/mpeg" length="76932332" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-037.mp3?resync=2026-10-12</guid>
       <itunes:duration>53:25</itunes:duration>
       <itunes:title>EP 25.OpenAI 的 ChatGPT 负责人说他最想干掉模型选择器：12 亿用户的分发开始给插件开发者分钱，而多数互联网行为将由 agent 完成</itunes:title>
@@ -1792,7 +1875,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-034.mp3" type="audio/mpeg" length="88148204" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-034.mp3" type="audio/mpeg" length="88148204" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-034.mp3</guid>
       <itunes:duration>1:01:13</itunes:duration>
       <itunes:title>EP 24.Anthropic 增长负责人说他七成时间在救火「成功的副作用」：14 个月从 10 亿做到 190 亿美元年化收入，内部已经没人看线性图表</itunes:title>
@@ -1905,7 +1988,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-035.mp3" type="audio/mpeg" length="75768236" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-035.mp3" type="audio/mpeg" length="75768236" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-035.mp3</guid>
       <itunes:duration>52:37</itunes:duration>
       <itunes:title>EP 23.Instinct 创始人想让这东西永远免费：钱从商家那一端收，算力每周翻一倍</itunes:title>
@@ -2027,7 +2110,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-029-v8.mp3" type="audio/mpeg" length="72250028" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-029-v8.mp3" type="audio/mpeg" length="72250028" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-029-v8.mp3</guid>
       <itunes:duration>50:10</itunes:duration>
       <itunes:title>EP 22.十八问重构一场访谈，用物理世界AI与机器人自我颠覆的外卖平台：十年后骑手会变多还是变少？DoorDash 专场</itunes:title>
@@ -2153,7 +2236,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-026.mp3" type="audio/mpeg" length="54807596" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-026.mp3" type="audio/mpeg" length="54807596" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-026.mp3</guid>
       <itunes:duration>38:04</itunes:duration>
       <itunes:title>EP 21.十八问重构访谈AI推理公司：一块 GPU 的租金翻倍，还租得起吗？Baseten 专场</itunes:title>
@@ -2282,7 +2365,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-020-v2.mp3" type="audio/mpeg" length="76337989" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-020-v2.mp3" type="audio/mpeg" length="76337989" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-020-v2.mp3</guid>
       <itunes:duration>53:01</itunes:duration>
       <itunes:title>EP 20.十八问去访谈两位卖铲人：AI 生命科学专场重读——斯坦福《AI 超周期经济学》</itunes:title>
@@ -2371,7 +2454,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-019-v3.mp3" type="audio/mpeg" length="34674668" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-019-v3.mp3" type="audio/mpeg" length="34674668" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-019-v3.mp3</guid>
       <itunes:duration>24:05</itunes:duration>
       <itunes:title>EP 19.从网页到智能体：AI 编程如何重写软件经济学？——斯坦福《AI 超周期经济学》Coding AI 精读</itunes:title>
@@ -2463,7 +2546,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-018-v2.mp3" type="audio/mpeg" length="31940972" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-018-v2.mp3" type="audio/mpeg" length="31940972" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-018-v2.mp3</guid>
       <itunes:duration>22:11</itunes:duration>
       <itunes:title>EP 18.二十亿买下，几周后撤回：Meta 收购 Manus 的大逆转——AI 新闻播客三集连读</itunes:title>
@@ -2507,7 +2590,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-017-r2.mp3" type="audio/mpeg" length="45069740" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-017-r2.mp3" type="audio/mpeg" length="45069740" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-017.mp3</guid>
       <itunes:duration>31:18</itunes:duration>
       <itunes:title>EP 17.企业自己的 AI：为什么聪明模型不"懂"你的生意？——斯坦福《AI 超周期经济学》精读</itunes:title>
@@ -2604,7 +2687,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-016.mp3" type="audio/mpeg" length="33193196" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-016.mp3" type="audio/mpeg" length="33193196" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-016.mp3</guid>
       <itunes:duration>23:03</itunes:duration>
       <itunes:title>EP 16.算力不是芯片，是整条供应链——斯坦福《AI 超周期经济学》Infrastructure Capstone 精读</itunes:title>
@@ -2696,7 +2779,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-015.mp3" type="audio/mpeg" length="33975980" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-015.mp3" type="audio/mpeg" length="33975980" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-015.mp3</guid>
       <itunes:duration>23:36</itunes:duration>
       <itunes:title>EP 15.AGI 已到，价值何时移到应用层？——斯坦福《AI 超周期经济学》第十四讲精读</itunes:title>
@@ -2804,7 +2887,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-014.mp3" type="audio/mpeg" length="39706028" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-014.mp3" type="audio/mpeg" length="39706028" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-014.mp3</guid>
       <itunes:duration>27:34</itunes:duration>
       <itunes:title>EP 14.建 AI 工厂：数据中心一年烧掉多少钱？——斯坦福《AI 超周期经济学》第十三讲精读</itunes:title>
@@ -2853,7 +2936,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-013.mp3" type="audio/mpeg" length="33547436" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-013.mp3" type="audio/mpeg" length="33547436" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-013.mp3</guid>
       <itunes:duration>23:18</itunes:duration>
       <itunes:title>EP 13.GPU 经济：为什么 AI 天生这么能吃算力？—— 斯坦福《AI 超周期经济学》第十二讲精读</itunes:title>
@@ -2931,7 +3014,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-012.mp3" type="audio/mpeg" length="20585708" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-012.mp3" type="audio/mpeg" length="20585708" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-012.mp3</guid>
       <itunes:duration>14:18</itunes:duration>
       <itunes:title>EP 12.如何自然地把热爱变现—— My First Million 谈唯一性、护城河与生活方式</itunes:title>
@@ -3015,7 +3098,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-011-v2.mp3" type="audio/mpeg" length="35250092" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-011-v2.mp3" type="audio/mpeg" length="35250092" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-011-v2.mp3</guid>
       <itunes:duration>24:29</itunes:duration>
       <itunes:title>EP 11.AI 的钱在哪里？—— 斯坦福《生成式 AI 经济学》第一讲精读</itunes:title>
@@ -3096,7 +3179,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-010.mp3" type="audio/mpeg" length="19494188" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-010.mp3" type="audio/mpeg" length="19494188" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-010.mp3</guid>
       <itunes:duration>13:32</itunes:duration>
       <itunes:title>EP 10.AI 产品的第三时代—— OpenAI 产品负责人谈常驻 AI 同事</itunes:title>
@@ -3165,7 +3248,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-009.mp3" type="audio/mpeg" length="19022444" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-009.mp3" type="audio/mpeg" length="19022444" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-009.mp3</guid>
       <itunes:duration>13:13</itunes:duration>
       <itunes:title>EP 09.让 B2B 产品也被热爱的秘密—— Linear 产品负责人谈速度、质量与产品品味</itunes:title>
@@ -3236,7 +3319,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-008.mp3" type="audio/mpeg" length="23732972" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-008.mp3" type="audio/mpeg" length="23732972" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-008.mp3</guid>
       <itunes:duration>16:29</itunes:duration>
       <itunes:title>EP 08.智能体 AI 如何重塑创业格局—— 吴恩达谈规模、人才与创业真相</itunes:title>
@@ -3299,7 +3382,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Sat, 29 Aug 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-007.mp3" type="audio/mpeg" length="12825260" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-007.mp3" type="audio/mpeg" length="12825260" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-007.mp3</guid>
       <itunes:duration>8:54</itunes:duration>
       <itunes:title>EP 07.产品工作的新形态—— OpenAI Codex 负责人谈品味与判断力</itunes:title>
@@ -3372,7 +3455,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-006.mp3" type="audio/mpeg" length="48064364" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-006.mp3" type="audio/mpeg" length="48064364" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-006.mp3</guid>
       <itunes:duration>33:23</itunes:duration>
       <itunes:title>EP 06.Claude的2026：从智能体到编程未来的十五步—— 十五期短播客合集精讲</itunes:title>
@@ -3439,7 +3522,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-005.mp3" type="audio/mpeg" length="28687148" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-005.mp3" type="audio/mpeg" length="28687148" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-005.mp3</guid>
       <itunes:duration>19:55</itunes:duration>
       <itunes:title>EP 05.Cursor创始团队谈编程的未来—— Lex Fridman #447 访谈精讲</itunes:title>
@@ -3507,7 +3590,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-004.mp3" type="audio/mpeg" length="21176684" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-004.mp3" type="audio/mpeg" length="21176684" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-004.mp3</guid>
       <itunes:duration>14:42</itunes:duration>
       <itunes:title>EP 04.我们后悔产品管理这个职能的存在—— Whatnot CPO 访谈精讲</itunes:title>
@@ -3581,7 +3664,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-003.mp3" type="audio/mpeg" length="15416108" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-003.mp3" type="audio/mpeg" length="15416108" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-003.mp3</guid>
       <itunes:duration>10:42</itunes:duration>
       <itunes:title>EP 03.从神经网络到 AGI：Dario Amodei 眼中的 AI 未来——访谈精讲</itunes:title>
@@ -3664,7 +3747,7 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取播客相关学习素材。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-poster-v5.png" alt="加入好事发声听友群" /&gt;&lt;/p&gt;</description>
       <pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-002.mp3" type="audio/mpeg" length="35323244" />
+      <enclosure url="https://raw.githubusercontent.com/joycenotebook/joyce-podcast/main/audio/ep-002.mp3" type="audio/mpeg" length="35323244" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-002.mp3</guid>
       <itunes:duration>24:31</itunes:duration>
       <itunes:title>EP 02.Anthropic 产品团队如何做到比别人快？—— Cat Wu 访谈精讲</itunes:title>
