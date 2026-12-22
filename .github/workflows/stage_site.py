@@ -85,8 +85,10 @@ def stage():
             raise SystemExit(f"missing audio file: {name}")
         shutil.copy2(source, audio_dir / name)
         copied += source.stat().st_size
-    if copied > 900_000_000:
-        raise SystemExit(f"pages audio is {copied} bytes, over the 900MB guard")
+    # Audio plus the rest of the site must stay under GitHub Pages' 1 GB limit.
+    # 900MB left no room after EP 50; 950MB audio plus ~11MB of pages is still under 1 GB.
+    if copied > 950_000_000:
+        raise SystemExit(f"pages audio is {copied} bytes, over the 950MB guard")
 
     changed = 0
     for path in SITE.rglob("*"):
