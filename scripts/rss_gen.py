@@ -141,7 +141,11 @@ def build_rss(cfg: dict, episodes: list[dict], root: Path) -> str:
         ET.SubElement(channel, f"{{{ITUNES}}}owner").append(E("email", cfg["email"]))
     channel.append(E(f"{{{ITUNES}}}author", cfg.get("author", "")))
     channel.append(E(f"{{{ITUNES}}}explicit", "false"))
-    channel.append(E(f"{{{ITUNES}}}subtitle", cfg.get("description", "")))
+    # Apple caps itunes:subtitle at 255 characters. Keep the long intro in description and summary.
+    subtitle = (cfg.get("subtitle") or cfg.get("description", "")).strip()
+    if len(subtitle) > 255:
+        subtitle = subtitle[:254].rstrip() + "…"
+    channel.append(E(f"{{{ITUNES}}}subtitle", subtitle))
     channel.append(E(f"{{{ITUNES}}}summary", cfg.get("description", "")))
     channel.append(E(f"{{{ITUNES}}}type", "episodic"))
     if cfg.get("cover_url"):
@@ -191,6 +195,36 @@ def build_rss(cfg: dict, episodes: list[dict], root: Path) -> str:
     return ET.tostring(root, encoding="unicode", xml_declaration=True)
 
 
+def about_html(text: str) -> str:
+    """Keep channel-intro paragraphs and bullets readable on the homepage."""
+    blocks: list[str] = []
+    bullets: list[str] = []
+
+    def flush() -> None:
+        nonlocal bullets
+        if bullets:
+            items = "".join(f"<li>{xml_escape(b)}</li>" for b in bullets)
+            blocks.append(f"<ul>{items}</ul>")
+            bullets = []
+
+    for para in (text or "").split("\n"):
+        line = para.strip()
+        if not line:
+            flush()
+            continue
+        if line.startswith("- "):
+            bullets.append(line[2:])
+            continue
+        flush()
+        # Leave a visible gap where the English channel intro starts.
+        if line.startswith("First-hand"):
+            blocks.append(f'<p style="margin-top:2.4em">{xml_escape(line)}</p>')
+        else:
+            blocks.append(f"<p>{xml_escape(line)}</p>")
+    flush()
+    return "\n    ".join(blocks)
+
+
 def cover_filename(cfg: dict) -> str:
     url = (cfg.get("cover_url") or "").rstrip("/")
     name = url.rsplit("/", 1)[-1] if url else ""
@@ -226,7 +260,7 @@ def render_index(cfg: dict, episodes: list[dict], root: Path) -> str:
   <main>
     <img class="cover" src="./{cover_filename(cfg)}" alt="{cfg["title"]}封面" />
     <h1>{cfg["title"]}</h1>
-    <p>{cfg.get("description", "")}</p>
+    {about_html(cfg.get("description", ""))}
     <p>订阅 RSS：<a href="./feed.xml">feed.xml</a>（可粘贴到小宇宙搜索栏）</p>
 {body}
   </main>
