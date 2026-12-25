@@ -14,6 +14,20 @@
   "speaker_id": "voice-clone-6a89685731af54c9011c09c7",
   "episodes": [
     {
+      "id": "ep-091",
+      "title": "EP 51.为什么智能体时代需要一套新操作系统？｜a16z 对谈 DHH",
+      "file": "ep-091.mp3",
+      "duration_sec": 2033,
+      "size_bytes": 32526953,
+      "desc": "为什么智能体时代需要一套新操作系统？拆解 a16z 对谈 DHH 的三笔商业账：钱收在哪一层、真正锁住用户的是什么，以及那些炸裂数字后面还藏着什么条件。",
+      "pub_date": "2026-12-25T15:25:32+08:00",
+      "listed": true,
+      "duration": 2033,
+      "duration_mmss": "33:53",
+      "size": 32526953,
+      "guid": "https://joycenotebook.github.io/joyce-podcast/audio/ep-091.mp3"
+    },
+    {
       "id": "ep-090",
       "title": "EP 50.不卖工具直接按结果收费：AI重写软件账本，老巨头为什么转不动身？ | Bret Taylor",
       "file": "ep-090.mp3",
