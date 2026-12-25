@@ -94,19 +94,19 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;h2&gt;2. ⏱️ 时间轴：&lt;/h2&gt;
 &lt;p&gt;00:00 为什么智能体时代需要一套新操作系统？&lt;/p&gt;
 &lt;p&gt;开场介绍 DHH 和 Omarchy，再抛出今天要问透的五个问题：Linux 的旧缺点、应用锁定、软件护城河、上游垄断，以及三年超过 macOS 靠不靠谱。&lt;/p&gt;
-&lt;p&gt;04:06 过去让 Linux 最难用的三件事，为什么成了智能体最喜欢的底座？&lt;/p&gt;
+&lt;p&gt;04:03 过去让 Linux 最难用的三件事，为什么成了智能体最喜欢的底座？&lt;/p&gt;
 &lt;p&gt;命令行、配置文件和详细报错，过去让人远离 Linux，现在方便智能体直接改系统。DHH 据此判断，macOS 和 Windows 已经不适应智能体时代。&lt;/p&gt;
-&lt;p&gt;09:48 苹果和微软靠常用应用锁住了用户，为什么 AI 正在松动这把锁？&lt;/p&gt;
+&lt;p&gt;09:45 苹果和微软靠常用应用锁住了用户，为什么 AI 正在松动这把锁？&lt;/p&gt;
 &lt;p&gt;旧生态最肥的生意，是应用商店从别人生意里抽走的三成过路费。真正锁人的是应用在不在。开发变便宜之后，第三套操作系统的窗口重新打开。&lt;/p&gt;
-&lt;p&gt;14:59 当写代码的门槛接近于零，软件公司最后剩下的护城河是什么？&lt;/p&gt;
+&lt;p&gt;14:55 当写代码的门槛接近于零，软件公司最后剩下的护城河是什么？&lt;/p&gt;
 &lt;p&gt;DHH 说，还以为百万行源代码里有护城河的人在自欺欺人。马丁用《星际争霸》反问之后，两人把值钱的位置落到品味和最后百分之二的细节上。&lt;/p&gt;
-&lt;p&gt;20:57 上游大模型会形成垄断吗？软件与物理机器人的进化速度差多远？&lt;/p&gt;
+&lt;p&gt;20:54 上游大模型会形成垄断吗？软件与物理机器人的进化速度差多远？&lt;/p&gt;
 &lt;p&gt;下游每月两百美元用得很爽，上游如果只剩少数封闭巨头，定价权就会回到它们手里。软件开发像是已经进入超级智能，物理机器人却还要按更长的年份来算。&lt;/p&gt;
-&lt;p&gt;26:35 三年内超过 macOS 靠谱吗？为什么个人黑客正在重新拿回电脑的主动权？&lt;/p&gt;
+&lt;p&gt;26:32 三年内超过 macOS 靠谱吗？为什么个人黑客正在重新拿回电脑的主动权？&lt;/p&gt;
 &lt;p&gt;DHH 把三年超过 macOS 称作自己的「夸大妄想」，又说未来十二个月胜算不到五成。结尾落到个人黑客、匿名创作者和演示文化的回归。&lt;/p&gt;
-&lt;p&gt;31:45 这期最后带走哪三笔商业账？&lt;/p&gt;
+&lt;p&gt;31:43 这期最后带走哪三笔商业账？&lt;/p&gt;
 &lt;p&gt;钱收在哪一层，真正的对手和护城河在哪里，以及越炸裂的预测越要连着它的条件一起听。&lt;/p&gt;
-&lt;p&gt;时间以含片头成片为准；总时长 33:53。&lt;/p&gt;
+&lt;p&gt;时间以含片头成片为准；总时长 33:50。&lt;/p&gt;
 &lt;h2&gt;3. 延伸阅读&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://a16z.com/podcast/why-ai-has-dhh-working-16-hour-days/"&gt;Why AI Has DHH Working 16-Hour Days&lt;/a&gt;，本期拆解的英文原片官方页，发布于 2026.11.20。DHH 在这里讲 Omarchy、应用锁定、软件护城河和开源。&lt;/li&gt;
@@ -132,9 +132,9 @@ Bilingual editions available · Primary sources linked every episode · Facts se
 &lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。下方二维码 2027年1月1日前有效。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep091-20270101.jpg" alt="加入好事发声听友群（2027年1月1日前有效）" /&gt;&lt;/p&gt;</description>
       <pubDate>Fri, 25 Dec 2026 07:25:32 +0000</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-091.mp3" type="audio/mpeg" length="32526953" />
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-091.mp3" type="audio/mpeg" length="32487401" />
       <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-091.mp3</guid>
-      <itunes:duration>33:53</itunes:duration>
+      <itunes:duration>33:50</itunes:duration>
       <itunes:title>EP 51.为什么智能体时代需要一套新操作系统？｜a16z 对谈 DHH</itunes:title>
       <itunes:subtitle>为什么智能体时代需要一套新操作系统？拆解 a16z 对谈 DHH 的三笔商业账：钱收在哪一层、真正锁住用户的是什么，以及那些炸裂数字后面还藏着什么条件。</itunes:subtitle>
       <itunes:summary>为什么智能体时代需要一套新操作系统？拆解 a16z 对谈 DHH 的三笔商业账：钱收在哪一层、真正锁住用户的是什么，以及那些炸裂数字后面还藏着什么条件。</itunes:summary>
