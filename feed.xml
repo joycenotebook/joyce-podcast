@@ -26,7 +26,7 @@ Hosted by Joyce Li (8.5 yrs strategy &amp; commercial DD, Oxford visiting studen
 
 Bilingual editions available · Primary sources linked every episode · Facts separated from opinion. Collaborations &amp; Weekly Memo: WeChat LeedsLee2010</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:52:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:25:32 +0000</lastBuildDate>
     <generator>dai-kexing</generator>
     <itunes:owner>
       <email>lijiexin2010@163.com</email>
@@ -62,6 +62,83 @@ Bilingual editions available · Primary sources linked every episode · Facts se
       <title>发声 Taste, Out loud</title>
       <link>https://joycenotebook.github.io/joyce-podcast/</link>
     </image>
+    <item>
+      <title>EP 51.为什么智能体时代需要一套新操作系统？｜a16z 对谈 DHH</title>
+      <link>https://joycenotebook.github.io/joyce-podcast/ep-091.html</link>
+      <description>&lt;p&gt;【欢迎订阅】&lt;/p&gt;
+&lt;p&gt;这一期拆 a16z Show 对谈 37signals 联合创始人、Ruby on Rails 作者 DHH。他讲自己连续几个月几乎不亲手写代码，靠智能体做出面向智能体的 Linux 桌面 Omarchy。这一期沿着三笔商业账，拆开钱收在哪一层、真正锁住用户的是什么，以及那些炸裂数字后面还藏着什么条件。&lt;/p&gt;
+&lt;p&gt;🎧 本期你会听到：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;过去让 Linux 桌面难用的命令行、配置文件和报错，为什么成了智能体喜欢的底座&lt;/li&gt;
+&lt;li&gt;真正锁住用户的是不是操作系统本身，应用商店抽走的三成过路费为什么可能被动摇&lt;/li&gt;
+&lt;li&gt;写代码的门槛接近于零之后，软件公司最后剩下的护城河是什么&lt;/li&gt;
+&lt;li&gt;下游每月两百美元用得很爽，上游如果只剩两家封闭巨头，会不会被重新定价&lt;/li&gt;
+&lt;li&gt;三年内超过 macOS 的目标，和未来十二个月的胜算，为什么不是一回事&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;带走几句判断：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;旧缺点可以变成新底座。&lt;br /&gt;命令行、配置文件和难懂的报错，过去让普通人远离 Linux。智能体不靠点按钮，这些地方反而方便它直接改系统。&lt;/li&gt;
+&lt;li&gt;锁住用户的是应用，不是操作系统的名字。&lt;br /&gt;没有大家每天要用的软件，新系统很难让人搬家。开发门槛下降之后，这把锁才开始松动。&lt;/li&gt;
+&lt;li&gt;代码存量不再自动等于护城河。&lt;br /&gt;DHH 说，还以为百万行源代码里有护城河的人在自欺欺人。真正稀缺的是品味、最后百分之二的打磨，以及把愿景交给智能体落地的眼光。&lt;/li&gt;
+&lt;li&gt;下游便宜，不等于上游不会重新定价。&lt;br /&gt;开源、开放权重和能放在桌上的本地算力，是防止少数巨头拿走定价权的条件。&lt;/li&gt;
+&lt;li&gt;大预测要连着条件一起听。&lt;br /&gt;三年超过 macOS，是 DHH 自己说的「夸大妄想」。未来十二个月，他也承认胜算不到五成。软件里的超级智能，和物理机器人的时间表，不是同一条。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;1. 讲者与来源&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;【原节目】The a16z Show&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://a16z.com/podcast/why-ai-has-dhh-working-16-hour-days/"&gt;Why AI Has DHH Working 16-Hour Days&lt;/a&gt;（2026.11.20）&lt;/p&gt;
+&lt;p&gt;Andreessen Horowitz 的对谈节目，这一集也以《Why the Agent Era Needs a New Operating System | DHH》发布。节目讨论智能体时代为什么重新打开了做一套新操作系统的窗口。正片约 53 分钟。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;【主持人】Martin Casado、Anish Acharya&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Martin Casado 是 a16z 基础设施方向的普通合伙人。Anish Acharya 是 a16z 消费方向的普通合伙人。两人一起主持这场对谈。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;【嘉宾】David Heinemeier Hansson（DHH）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;37signals 联合创始人，Ruby on Rails 网页框架作者，也是 Omarchy 这套面向智能体的 Linux 桌面的发起人。&lt;/p&gt;
+&lt;h2&gt;2. ⏱️ 时间轴：&lt;/h2&gt;
+&lt;p&gt;00:00 为什么智能体时代需要一套新操作系统？&lt;/p&gt;
+&lt;p&gt;开场介绍 DHH 和 Omarchy，再抛出今天要问透的五个问题：Linux 的旧缺点、应用锁定、软件护城河、上游垄断，以及三年超过 macOS 靠不靠谱。&lt;/p&gt;
+&lt;p&gt;04:06 过去让 Linux 最难用的三件事，为什么成了智能体最喜欢的底座？&lt;/p&gt;
+&lt;p&gt;命令行、配置文件和详细报错，过去让人远离 Linux，现在方便智能体直接改系统。DHH 据此判断，macOS 和 Windows 已经不适应智能体时代。&lt;/p&gt;
+&lt;p&gt;09:48 苹果和微软靠常用应用锁住了用户，为什么 AI 正在松动这把锁？&lt;/p&gt;
+&lt;p&gt;旧生态最肥的生意，是应用商店从别人生意里抽走的三成过路费。真正锁人的是应用在不在。开发变便宜之后，第三套操作系统的窗口重新打开。&lt;/p&gt;
+&lt;p&gt;14:59 当写代码的门槛接近于零，软件公司最后剩下的护城河是什么？&lt;/p&gt;
+&lt;p&gt;DHH 说，还以为百万行源代码里有护城河的人在自欺欺人。马丁用《星际争霸》反问之后，两人把值钱的位置落到品味和最后百分之二的细节上。&lt;/p&gt;
+&lt;p&gt;20:57 上游大模型会形成垄断吗？软件与物理机器人的进化速度差多远？&lt;/p&gt;
+&lt;p&gt;下游每月两百美元用得很爽，上游如果只剩少数封闭巨头，定价权就会回到它们手里。软件开发像是已经进入超级智能，物理机器人却还要按更长的年份来算。&lt;/p&gt;
+&lt;p&gt;26:35 三年内超过 macOS 靠谱吗？为什么个人黑客正在重新拿回电脑的主动权？&lt;/p&gt;
+&lt;p&gt;DHH 把三年超过 macOS 称作自己的「夸大妄想」，又说未来十二个月胜算不到五成。结尾落到个人黑客、匿名创作者和演示文化的回归。&lt;/p&gt;
+&lt;p&gt;31:45 这期最后带走哪三笔商业账？&lt;/p&gt;
+&lt;p&gt;钱收在哪一层，真正的对手和护城河在哪里，以及越炸裂的预测越要连着它的条件一起听。&lt;/p&gt;
+&lt;p&gt;时间以含片头成片为准；总时长 33:53。&lt;/p&gt;
+&lt;h2&gt;3. 延伸阅读&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://a16z.com/podcast/why-ai-has-dhh-working-16-hour-days/"&gt;Why AI Has DHH Working 16-Hour Days&lt;/a&gt;，本期拆解的英文原片官方页，发布于 2026.11.20。DHH 在这里讲 Omarchy、应用锁定、软件护城河和开源。&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=TtOoLanFzGw"&gt;YouTube：Why AI Has DHH Working 16-Hour Days&lt;/a&gt;，同一场对谈的视频版，方便对照原声。&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://podcasts.apple.com/us/podcast/why-the-agent-era-needs-a-new-operating-system-dhh/id842818711?i=1000803152201"&gt;Apple Podcasts：Why the Agent Era Needs a New Operating System | DHH&lt;/a&gt;，同一集在 Apple Podcasts 上的条目，标题用的是另一官方题。&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://omarchy.org/"&gt;Omarchy&lt;/a&gt;，DHH 发起的 Linux 桌面。本期反复用它说明，操作系统可以按智能体来设计，而不是在老系统外面打补丁。&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://basecamp.com/books/#rework"&gt;《重来》/ Rework&lt;/a&gt;，DHH 参与写作的商业书。开场用它介绍这位写了二十多年协作软件的作者。&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://basecamp.com/books/#calm"&gt;《工作没必要那么拼命》/ It Doesn't Have to Be Crazy at Work&lt;/a&gt;，DHH 参与写作的另一本书。正文用它对照：写出这本书的人，最近反而每天工作十六小时，因为智能体让改细节变得太顺手。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;本期提到的作品：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;《重来》/ Rework。开场介绍 DHH 时提到，用来说明他不只是框架作者，也写过畅销商业书。&lt;/li&gt;
+&lt;li&gt;《工作没必要那么拼命》/ It Doesn't Have to Be Crazy at Work。用来解释他最近为什么反而每天工作十六小时：对完美主义者来说，智能体把修细节的阻力拿掉了。&lt;/li&gt;
+&lt;li&gt;《星际争霸》/ StarCraft。主持人 Martin Casado 说自己五十岁了还在玩这款游戏，官方刚微调一个存在了二十年的兵种数值。他用这个例子说明，软件能活很久，靠的不是代码行数，而是长尾的设计选择和品味。&lt;/li&gt;
+&lt;li&gt;Leonard Cohen 的歌词。DHH 化用「先拿下曼哈顿，再拿下柏林」，给自己的路线定口号：先拿下桌面，再拿下手机。&lt;/li&gt;
+&lt;li&gt;威廉·吉布森的名言 The future is already here. It's just not evenly distributed。DHH 用它说明，与其焦虑一年后世界长什么样，不如先把手头已经存在的工具用到极致。&lt;/li&gt;
+&lt;li&gt;游戏《俄罗斯方块》。Fireworks 的现场演示里，观众说完「给我做个俄罗斯方块」，几秒钟后游戏跑起来。用来说明生成速度已经快到可以当场改出一个能玩的程序。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;4. 💬 本期互动&lt;/h2&gt;
+&lt;p&gt;如果写代码的门槛继续下降，你觉得软件公司最后还能守住的，是代码本身，还是品味、细节，以及把智能体用起来的判断？&lt;/p&gt;
+&lt;p&gt;欢迎在评论区分享。&lt;/p&gt;
+&lt;h2&gt;5. 听友群&lt;/h2&gt;
+&lt;p&gt;加入听友群获取课程逐字稿、精读讲解稿、行业金句与核心思维模型等学习素材。下方二维码 2026年12月25日前有效。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep089-20261225.jpg" alt="加入好事发声听友群（2026年12月25日前有效）" /&gt;&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 07:25:32 +0000</pubDate>
+      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-091.mp3" type="audio/mpeg" length="32526953" />
+      <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-091.mp3</guid>
+      <itunes:duration>33:53</itunes:duration>
+      <itunes:title>EP 51.为什么智能体时代需要一套新操作系统？｜a16z 对谈 DHH</itunes:title>
+      <itunes:subtitle>为什么智能体时代需要一套新操作系统？拆解 a16z 对谈 DHH 的三笔商业账：钱收在哪一层、真正锁住用户的是什么，以及那些炸裂数字后面还藏着什么条件。</itunes:subtitle>
+      <itunes:summary>为什么智能体时代需要一套新操作系统？拆解 a16z 对谈 DHH 的三笔商业账：钱收在哪一层、真正锁住用户的是什么，以及那些炸裂数字后面还藏着什么条件。</itunes:summary>
+    </item>
     <item>
       <title>EP 50.不卖工具直接按结果收费：AI重写软件账本，老巨头为什么转不动身？ | Bret Taylor</title>
       <link>https://joycenotebook.github.io/joyce-podcast/ep-090.html</link>
