@@ -26,7 +26,7 @@ Hosted by Joyce Li (8.5 yrs strategy &amp; commercial DD, Oxford visiting studen
 
 Bilingual editions available · Primary sources linked every episode · Facts separated from opinion. Collaborations &amp; Weekly Memo: WeChat LeedsLee2010</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:31:26 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:25:32 +0000</lastBuildDate>
     <generator>dai-kexing</generator>
     <itunes:owner>
       <email>lijiexin2010@163.com</email>
@@ -62,102 +62,6 @@ Bilingual editions available · Primary sources linked every episode · Facts se
       <title>发声 Taste, Out loud</title>
       <link>https://joycenotebook.github.io/joyce-podcast/</link>
     </image>
-    <item>
-      <title>EP 52.为什么智能体时代需要一套新操作系统？｜a16z 对谈 DHH（更新版本）</title>
-      <link>https://joycenotebook.github.io/joyce-podcast/ep-092.html</link>
-      <description>&lt;p&gt;【欢迎订阅】&lt;/p&gt;
-&lt;p&gt;这一期拆 a16z Show 的一场对谈：两位合伙人 Martin Casado 和 Anish Acharya 请来了 37signals 联合创始人、Ruby on Rails 作者 DHH，他正在做一套基于 Linux、面向智能体设计的桌面系统 Omarchy。DHH 讲的其实是三笔账：旧格局里的钱收在哪一层，代码变便宜以后壁垒还剩什么，以及上游模型的定价权最后会落在谁手里。这一期把他的原话、他的估算和主理人的判断分开讲。&lt;/p&gt;
-&lt;p&gt;🎧 本期你会听到：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;过去让 Linux 桌面难用的三件事，为什么到了智能体时代反而成了智能体最需要的条件&lt;/li&gt;
-&lt;li&gt;苹果和微软的旧格局真正靠什么留住用户，这层依赖为什么可能被智能体松开&lt;/li&gt;
-&lt;li&gt;写代码的成本大幅下降以后，软件公司最后剩下的壁垒是什么&lt;/li&gt;
-&lt;li&gt;下游每月两百美元就能干很多活，上游模型如果只剩少数几家，定价权会不会被拿走&lt;/li&gt;
-&lt;li&gt;DHH 说三年内超过 macOS，又承认未来十二个月胜算不到五成，这个目标该怎么验证&lt;/li&gt;
-&lt;li&gt;一套免费开源的操作系统能不能赚钱，第三种操作系统背后是谁在推动&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;带走几句判断：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;过去让 Linux 难用的三件事，恰恰是智能体最喜欢的。&lt;br /&gt;命令行、难懂的配置文件和看不懂的报错，过去把普通人挡在外面；智能体要的正是可以直接读写、可以直接改的入口。&lt;/li&gt;
-&lt;li&gt;DHH 非常看好一个判断：macOS 和 Windows 都不适合智能体时代。&lt;br /&gt;他的理由是，过去四十年的操作系统围绕鼠标点击设计，这套交互不适合智能体。&lt;/li&gt;
-&lt;li&gt;Linux 是底层系统，Omarchy 是 DHH 团队在它之上打包出来的桌面。&lt;br /&gt;DHH 说，过去五六个月他没有亲手为 Omarchy 写过一行代码，但通过智能体写了几十万行，用来加快 Omarchy 本身的开发。&lt;/li&gt;
-&lt;li&gt;做产品的人，值得检查自己有没有给智能体留出命令行、配置和清楚的报错这三类入口。&lt;br /&gt;不过这只是产品体验层面的信号，Omarchy 留下了多少持续使用的用户，原文没有给出留存数据。&lt;/li&gt;
-&lt;li&gt;到了手机端，谷歌和苹果形成双寡头，把别人业务里那百分之三十的收入分了。&lt;br /&gt;这是 DHH 对旧格局里钱收在哪一层的说法。&lt;/li&gt;
-&lt;li&gt;Omacom 基金会筹到的，是赞助和算力补贴，不是可持续的商业营收。&lt;br /&gt;DHH 说已经筹到大约两千三百万美元的 tokens 和捐款，期间签了很多合同，每一份都由智能体完成。&lt;/li&gt;
-&lt;li&gt;如果应用可以低成本复刻，或者干脆由智能体直接完成任务，应用商店靠「应用齐全」收取分成的基础就会变弱。&lt;br /&gt;但这只是方向上的推演，不是已经发生的结果。&lt;/li&gt;
-&lt;li&gt;评估一家软件公司，要多看产品细节和持续打磨的能力，少看代码规模。&lt;br /&gt;代码存量不再是壁垒，不等于壁垒消失了；按 Martin 和 DHH 的说法，壁垒转到了品味、长尾设计选择，以及愿意把最后百分之二磨完的人身上。&lt;/li&gt;
-&lt;li&gt;听到「超级智能」这类判断时，要先问它说的是软件还是物理世界。&lt;br /&gt;软件开发里的进展，不能直接推到需要电机、执行器和机械结构的产品上。&lt;/li&gt;
-&lt;li&gt;代码免费，硬件商为什么还要为 B 端预装付钱？&lt;br /&gt;硬件商买的是代码之外的东西：开箱就能稳跑的兼容调教、受保护的品牌认证，以及长期安全补丁和售后责任。&lt;/li&gt;
-&lt;li&gt;Omarchy 自己很难靠系统本身赚大钱，它更像一块「免费底座」。&lt;br /&gt;这几笔 B 端认证和支持费，规模跟苹果卖整机、微软收全球预装费完全不在一个量级。&lt;/li&gt;
-&lt;li&gt;操作系统不同，单次调用模型的 token 消耗一样，差别在别处。&lt;br /&gt;差别不在「单次更贵」，而在「能交给智能体干的活变多了，总用量涨了」，以及「买硬件的钱换了去向」。&lt;/li&gt;
-&lt;li&gt;在 macOS 上，权限弹窗和不能直接用命令行改的设置，让大多数人只用得上轻度订阅。&lt;br /&gt;大多数人只拿 AI 聊聊天、写写代码片段，每月二十美元的订阅就够用；换成向智能体敞开的 Linux 桌面后，原来不花 token 的活变成了烧 token 的活。&lt;/li&gt;
-&lt;li&gt;上游大模型厂商给 Omarchy 捐 token，算的是一笔很清醒的生态账。&lt;br /&gt;开放桌面能带来更大的 token 用量，也能绕开旧系统的权限卡位，所以上游有动力扶植第三种操作系统。&lt;/li&gt;
-&lt;li&gt;研发成本降下来，省下的钱不一定留在软件公司账上。&lt;br /&gt;智能体时代变成了「低固定研发成本、持续的边际推理账单」；做应用的门槛一降，同类产品供给泛滥，买量更贵、留存更难，毛利还要被上游模型抽走一层。&lt;/li&gt;
-&lt;li&gt;国内团队真正该借鉴的，是「面向智能体留入口」的产品思路。&lt;br /&gt;国内用户的重心在手机端和超级 App 里，不能照搬「桌面换 Linux」的剧本；做工具时，尽早把核心能力开放成清晰的命令行或可调用接口。&lt;/li&gt;
-&lt;li&gt;出海团队要尽早把网页端订阅、自有账号体系和品牌直连建起来。&lt;br /&gt;靠应用商店自然流量吃订阅的纯功能轻工具最危险，因为复刻成本太低；壁垒要往行业工作流、审美口碑和私有数据上移。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2&gt;1. 讲者与来源&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;【原节目】The a16z Show&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://a16z.com/podcast/why-ai-has-dhh-working-16-hour-days/"&gt;Why AI Has DHH Working 16-Hour Days&lt;/a&gt;（2026.11.20）&lt;/p&gt;
-&lt;p&gt;Andreessen Horowitz 的对谈节目，这一集也以《Why the Agent Era Needs a New Operating System | DHH》发布。节目讨论智能体时代为什么需要一套新的操作系统。正片约 53 分钟。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;【主持人】Martin Casado、Anish Acharya&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Martin Casado 是 a16z 基础设施方向的普通合伙人。Anish Acharya 是 a16z 消费方向的普通合伙人。两人一起主持这场对谈。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;【嘉宾】David Heinemeier Hansson（DHH）&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;37signals 联合创始人，Ruby on Rails 网页框架作者，也是 Omarchy 这套基于 Linux 的桌面系统的发起人。&lt;/p&gt;
-&lt;h2&gt;2. ⏱️ 时间轴：&lt;/h2&gt;
-&lt;p&gt;00:00 为什么智能体时代需要一套新操作系统？&lt;/p&gt;
-&lt;p&gt;开场介绍 DHH 和 Omarchy，交代三笔账，再抛出今天要拆的五个问题。&lt;/p&gt;
-&lt;p&gt;02:27 过去让 Linux 难用的三件事，为什么成了智能体最需要的条件？&lt;/p&gt;
-&lt;p&gt;命令行、配置文件和详细报错，过去让人远离 Linux，现在方便智能体直接改系统。DHH 据此判断，macOS 和 Windows 不适合智能体时代，并把苹果比作智能体时代的 AOL。&lt;/p&gt;
-&lt;p&gt;07:01 苹果和微软靠常用应用留住了用户，为什么智能体正在松开这层依赖？&lt;/p&gt;
-&lt;p&gt;真正让用户离不开旧生态的，是常用应用在不在。缺的应用可以被很快做出来，有些应用可能根本不需要了，第三套操作系统的机会窗口因此重新打开。&lt;/p&gt;
-&lt;p&gt;11:14 写代码的成本大幅下降以后，软件公司最后剩下的壁垒是什么？&lt;/p&gt;
-&lt;p&gt;DHH 说，还以为源代码里有护城河的人在自欺欺人。Martin 用《星际争霸》提出不同角度，两人把剩下的壁垒落到品味、长尾设计选择和最后百分之二的打磨上。&lt;/p&gt;
-&lt;p&gt;16:09 上游大模型会不会形成垄断？软件和物理机器人的时间表差多远？&lt;/p&gt;
-&lt;p&gt;DHH 认为必须保有开源和开放权重，才能让竞争保持诚实。软件开发在他看来已经有了超级智能，物理机器人在宇树工程师那里还要按四年、五年甚至十年算。&lt;/p&gt;
-&lt;p&gt;20:46 三年内超过 macOS 的目标，DHH 自己给了多大胜算？&lt;/p&gt;
-&lt;p&gt;DHH 把三年超过 macOS 称为自己的夸大野心，又说未来十二个月胜算不超过一半。随后讲到编程高手的投入、程序员的焦虑，以及匿名黑客和演示文化的回归。&lt;/p&gt;
-&lt;p&gt;24:35 免费开源的操作系统能不能赚钱，第三种操作系统背后是谁在推动？&lt;/p&gt;
-&lt;p&gt;顺着商业账本追三个问题：免费系统靠什么收钱，上下游为什么有动力扶植第三种操作系统，以及软件公司的单位经济模型、中国和出海市场该怎么算账、怎么避坑。&lt;/p&gt;
-&lt;p&gt;31:01 这期最后带走哪三笔账？&lt;/p&gt;
-&lt;p&gt;钱收在哪一层，壁垒在哪里，以及大的预测要连同条件一起看。&lt;/p&gt;
-&lt;p&gt;时间以含片头成片为准；总时长 32:32。&lt;/p&gt;
-&lt;h2&gt;3. 延伸阅读&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://a16z.com/podcast/why-ai-has-dhh-working-16-hour-days/"&gt;Why AI Has DHH Working 16-Hour Days&lt;/a&gt;，本期拆解的英文原片官方页，发布于 2026.11.20。DHH 在这里讲 Omarchy、应用锁定、软件壁垒和开源。&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=TtOoLanFzGw"&gt;YouTube：Why AI Has DHH Working 16-Hour Days&lt;/a&gt;，同一场对谈的视频版，方便对照英文原声。&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://podcasts.apple.com/us/podcast/why-the-agent-era-needs-a-new-operating-system-dhh/id842818711?i=1000803152201"&gt;Apple Podcasts：Why the Agent Era Needs a New Operating System | DHH&lt;/a&gt;，同一集在 Apple Podcasts 上的条目，标题用的是另一官方题。&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://omarchy.org/"&gt;Omarchy&lt;/a&gt;，DHH 发起的 Linux 桌面系统。本期反复用它说明，操作系统可以从一开始就按智能体来设计。&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://basecamp.com/books/#calm"&gt;《工作没必要那么拼命》/ It Doesn't Have to Be Crazy at Work&lt;/a&gt;，DHH 参与写作的书。正文提到他以前写过一本主张工作不必那么拼命的书，现在却每天工作十六小时。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;本期提到的作品与参照：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;AOL（America Online，美国在线）。DHH 把苹果比作智能体时代的 AOL，指早年把用户关在自家门户里、后来被开放互联网甩在身后的服务，用来对照「围墙花园」和开放的互联网。&lt;/li&gt;
-&lt;li&gt;Adobe Lightroom 和 Photoshop。DHH 说自己一直留着一台 Mac 只为运行 Lightroom，而 Omarchy 社区有人用两周复刻了整套 Lightroom；他也用 Photoshop 说明，大家会直接让智能体处理照片。&lt;/li&gt;
-&lt;li&gt;《星际争霸》/ StarCraft。主持人 Martin Casado 说自己五十岁了还在玩这款游戏，官方刚调整一个存在二十年的兵种数值。他用这个例子说明，软件的价值在于和代码行数无关的细微调整和长尾设计选择。&lt;/li&gt;
-&lt;li&gt;《工作没必要那么拼命》/ It Doesn't Have to Be Crazy at Work。用来对照 DHH 现在每天工作十六小时：智能体把从发现细节问题到修好之间的障碍拿掉了。&lt;/li&gt;
-&lt;li&gt;「先拿下曼哈顿，再拿下柏林」。DHH 用这句话给自己的路线定方向：先拿下桌面，再拿下手机。&lt;/li&gt;
-&lt;li&gt;威廉·吉布森的话「未来已经到来，只是分布还不均匀」。DHH 用它说明，自己更愿意关注现在正在用这些工具做什么。&lt;/li&gt;
-&lt;li&gt;游戏《俄罗斯方块》。Fireworks 的现场演示里，从「给我做一个俄罗斯方块」到游戏跑起来只用了四秒，用来说明生成速度已经快到可以当场做出能玩的程序。&lt;/li&gt;
-&lt;li&gt;底特律的工人和英国的织工。DHH 用他们类比今天担心自己位置会消失的程序员，认为这份焦虑值得同情，但唯一的方向是往前走。&lt;/li&gt;
-&lt;li&gt;九十年代的加密战争和演示文化。前者被 DHH 用来说明 AI 现在站在类似的关口；后者指不为商业、只为展示技术的动画演示，Omarchy 的屏保就是这种效果。&lt;/li&gt;
-&lt;li&gt;魔术八号球。谈到模型一年后会到哪里，DHH 的说法是：摇一摇魔术八号球，再问一次。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;4. 💬 本期互动&lt;/h2&gt;
-&lt;p&gt;如果你在做 AI 产品或软件，你的产品有没有给智能体留出命令行、配置和清楚的报错这三类入口？写代码的成本继续下降以后，你觉得自己还能守住的壁垒是什么？&lt;/p&gt;
-&lt;p&gt;欢迎在评论区分享。&lt;/p&gt;
-&lt;h2&gt;5. 听友群&lt;/h2&gt;
-&lt;p&gt;本期原始信源、精读讲解稿沉淀在「好事发声听友群」，欢迎做 AI、产品、投研与出海的朋友进群交流。下方二维码 2027 年 1 月 1 日前有效。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://joycenotebook.github.io/joyce-podcast/assets/listen-group-ep091-20270101.jpg" alt="加入好事发声听友群（2027年1月1日前有效）" /&gt;&lt;/p&gt;
-&lt;p&gt;如二维码已过期，或有创始人对谈、品牌内容合作意向，欢迎通过主页微信联系。&lt;/p&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 00:31:26 +0800</pubDate>
-      <enclosure url="https://joycenotebook.github.io/joyce-podcast/audio/ep-092.mp3" type="audio/mpeg" length="31238261" />
-      <guid isPermaLink="true">https://joycenotebook.github.io/joyce-podcast/audio/ep-092.mp3</guid>
-      <itunes:duration>32:32</itunes:duration>
-      <itunes:title>EP 52.为什么智能体时代需要一套新操作系统？｜a16z 对谈 DHH（更新版本）</itunes:title>
-      <itunes:subtitle>为什么智能体时代需要一套新操作系统？拆解 a16z 对谈 DHH 的三笔商业账：钱收在哪一层、代码变便宜以后壁垒还剩什么，以及上游模型的定价权最后会落在谁手里。</itunes:subtitle>
-      <itunes:summary>为什么智能体时代需要一套新操作系统？拆解 a16z 对谈 DHH 的三笔商业账：钱收在哪一层、代码变便宜以后壁垒还剩什么，以及上游模型的定价权最后会落在谁手里。</itunes:summary>
-    </item>
     <item>
       <title>EP 51.为什么智能体时代需要一套新操作系统？｜a16z 对谈 DHH</title>
       <link>https://joycenotebook.github.io/joyce-podcast/ep-091.html</link>
